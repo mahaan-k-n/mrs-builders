@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | MRS Builders – Civil Engineering Consultancy Mysore</title>
+  <meta name="description" content="Contact MRS Builders for structural design, civil engineering, and project management consulting in Mysore, Karnataka. Request a consultation or project quote." />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-mark">M</div>
+        <div class="logo-text">MRS Builders<span>Civil Engineering Consultancy</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta"><a href="contact.html" class="btn btn-primary">Get a Quote</a></div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <nav class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top:12px">Get a Quote</a>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span>Contact</span></div>
+      <span class="section-label">Reach Out</span>
+      <h1>Let's Build Something <span class="gold">Strong Together</span></h1>
+      <p style="margin-top:14px;font-size:1.05rem">Have a project in mind? Share the details and our engineering team will get back to you within 24 hours.</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info fade-up">
+          <span class="section-label">Get In Touch</span>
+          <h2>Contact <span class="gold">MRS Builders</span></h2>
+          <p>Reach out through any of the channels below or fill the form — we're here to help you with your next engineering challenge.</p>
+
+          <div class="contact-item" style="margin-top:8px">
+            <div class="contact-icon">📍</div>
+            <div class="contact-detail">
+              <div class="lbl">Office Location</div>
+              <div class="val">Mysore, Karnataka, India</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-detail">
+              <div class="lbl">Phone</div>
+              <div class="val">+91-XXXXXXXXXX</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-detail">
+              <div class="lbl">Email</div>
+              <div class="val">info@mrsbuilders.in</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div class="contact-detail">
+              <div class="lbl">Working Hours</div>
+              <div class="val">Mon – Sat, 9:00 AM – 6:00 PM</div>
+            </div>
+          </div>
+
+          <div style="margin-top:24px;background:var(--clr-surface-2);border:1px solid var(--clr-border);border-left:3px solid var(--clr-gold);border-radius:var(--radius-md);padding:20px 22px">
+            <h4 style="margin-bottom:6px">Quick Response Guarantee</h4>
+            <p style="font-size:0.85rem">We aim to respond to all project inquiries within 24 business hours. For urgent consultations, please call us directly.</p>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap fade-up">
+          <h3 style="margin-bottom:6px">Send Us a Message</h3>
+          <p style="margin-bottom:28px;font-size:0.9rem">Fill in your project details and we'll be in touch shortly.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91-XXXXXXXXXX" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="project_type">Project Type *</label>
+              <select id="project_type" name="project_type" required>
+                <option value="" disabled selected>Select your project type</option>
+                <option value="residential">Residential Building</option>
+                <option value="commercial">Commercial Building</option>
+                <option value="mixed">Mixed-Use Development</option>
+                <option value="infrastructure">Infrastructure Project</option>
+                <option value="industrial">Industrial Structure</option>
+                <option value="renovation">Renovation / Structural Audit</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Project Details *</label>
+              <textarea id="message" name="message" placeholder="Describe your project — location, size, scope, timeline, and any specific engineering requirements..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="submitBtn" style="width:100%;justify-content:center;font-size:1rem;padding:16px">
+              Send Message →
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            ✅ Thank you! Your message has been received.<br>
+            <span style="font-size:0.85rem;font-weight:400;color:var(--clr-text-muted);display:block;margin-top:8px">Our engineering team will contact you within 24 hours.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <span class="section-label">Engineering Expertise</span>
+      <h2>Trusted Civil Engineering <span class="gold">in Karnataka</span></h2>
+      <p>Explore our services and see how we can support your next construction project.</p>
+      <div class="cta-actions">
+        <a href="services.html" class="btn btn-primary">Our Services</a>
+        <a href="projects.html" class="btn btn-outline">View Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><div class="logo-mark">M</div><div class="logo-text">MRS Builders<span>Civil Engineering Consultancy</span></div></a>
+          <p>Engineering precision for residential and commercial construction in Mysore and across Karnataka.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">Structural Design</a></li><li><a href="services.html">Architectural Support</a></li><li><a href="services.html">Project Management</a></li><li><a href="services.html">Site Supervision</a></li><li><a href="services.html">Civil Drafting</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="#">📍 Mysore, Karnataka</a></li><li><a href="tel:+91XXXXXXXXXX">📞 +91-XXXXXXXXXX</a></li><li><a href="mailto:info@mrsbuilders.in">📧 info@mrsbuilders.in</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2024 MRS Builders. All rights reserved.</p><p>Civil Engineering Consultancy, Mysore, Karnataka</p></div>
+    </div>
+  </footer>
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+  <script src="main.js"></script>
+</body>
+</html>
