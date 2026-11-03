@@ -1,0 +1,38 @@
+/* Construction animations placed through the site (see SiteAnimation.jsx). Team page stays static on purpose. */
+.site-animation{display:block}
+.site-animation img{display:block;width:100%;height:auto}
+
+/* Home · Standards: supervisor reviewing drawings above the six standards */
+.standards-main{min-width:0}
+.standards-live{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:clamp(24px,3vw,44px);
+  margin:0 0 56px;padding:18px clamp(18px,2.4vw,30px) 18px 18px;border-radius:24px;background:linear-gradient(135deg,#0b2f67,#08275a);border:1px solid #ffffff14}
+.standards-live figcaption span{display:block;margin-bottom:12px;color:#d8b36b;font:500 12px 'DM Mono',monospace;letter-spacing:.1em}
+.standards-live figcaption b{display:block;color:#fff;font:600 clamp(20px,1.9vw,28px)/1.25 var(--sans);letter-spacing:-.025em}
+.standards .standards-main .standards-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 40px;padding-top:0}
+.standards .standards-main .standards-grid article{grid-template-columns:56px 1fr;gap:16px}
+.standards .standards-main .standards-grid h3{font-size:15px;letter-spacing:.12em;margin-bottom:10px}
+.standards .standards-main .standards-grid p{font-size:14.5px;line-height:1.65}
+@media(max-width:1180px){.standards .standards-main .standards-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  .standards-live{grid-template-columns:1fr;gap:14px;margin-bottom:44px;padding:12px 12px 20px}
+  .standards-live figcaption{padding:0 8px}
+  .standards .standards-main .standards-grid{grid-template-columns:1fr;gap:34px}
+}
+
+/* Home · delivery band: mixer truck crossing the site */
+.site-delivery{display:grid;grid-template-columns:minmax(340px,.85fr) minmax(0,1.45fr);align-items:center;gap:clamp(32px,5vw,80px);
+  padding:clamp(16px,2.5vw,40px) 8% clamp(64px,7vw,104px);background:linear-gradient(180deg,#061a3a,#08275a);color:#fff;overflow:hidden}
+.site-delivery-copy p{margin:0 0 18px;color:#d8b36b;font:500 12px 'DM Mono',monospace;letter-spacing:.1em}
+.site-delivery-copy h2{margin:0 0 18px;color:#fff;font:500 clamp(32px,3vw,48px)/1.04 var(--sans);letter-spacing:-.05em}
+.site-delivery-copy h2 em{display:block;color:#9fc1ff;font-style:normal}
+.site-delivery-copy>span{display:block;max-width:34ch;color:#dce7f7;font-size:16px;line-height:1.6}
+.site-delivery-copy ul{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.site-delivery-copy li{padding:8px 14px;border-radius:999px;border:1px solid #ffffff2e;background:#ffffff0d;font-size:13.5px;font-weight:600}
+.site-delivery-art{margin-right:-8vw}
+@media(max-width:900px){.site-delivery{grid-template-columns:1fr;padding:64px 20px}.site-delivery-art{margin:0 -20px}}
+
+/* About · story card: structural time-lapse instead of a second copy of the hero model */
+.about-story-model.is-live{display:grid;place-items:center;padding:clamp(20px,3vw,40px)}
+.about-story-model.is-live .site-animation{width:100%;max-width:560px}
+@media(max-width:900px){.about-story-model.is-live{height:auto;padding:10px 20px 24px}}
+@media(max-width:760px){.standards-live{margin-top:24px}}

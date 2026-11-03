@@ -1,0 +1,45 @@
+/* Global contact footer + floating contact dock (every page). */
+footer.site-footer{display:block;padding:0;background:#04162f;color:#fff}
+.cf-band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center;
+  padding:clamp(56px,7vw,96px) max(7%,calc((100vw - 1450px)/2));
+  background:radial-gradient(60% 90% at 100% 0%,rgba(217,168,78,.16),transparent 60%),linear-gradient(135deg,#0b2f67,#061a3a)}
+.cf-eyebrow{margin:0 0 16px;color:#d8b36b;font:500 12px 'DM Mono',monospace;letter-spacing:.1em}
+.cf-copy h2{margin:0 0 16px;color:#fff;font:500 clamp(34px,3.6vw,56px)/1.02 var(--sans);letter-spacing:-.05em;text-wrap:balance}
+.cf-copy h2 em{font-style:normal;color:#9fc1ff}
+.cf-lead{margin:0 0 26px;color:#dce7f7;font-size:16px;line-height:1.6}
+.cf-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:#D9A84E;color:#071027;
+  font:700 15px var(--sans);cursor:pointer;transition:transform .25s,background-color .25s}
+.cf-btn:hover{background:#F2C56B;transform:translateY(-2px)}
+.cf-ways{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
+.cf-ways a{display:flex;gap:14px;align-items:center;height:100%;padding:16px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  color:#fff;text-decoration:none;transition:background-color .25s,border-color .25s,transform .25s}
+.cf-ways a:hover{background:rgba(255,255,255,.1);border-color:rgba(242,197,107,.45);transform:translateY(-2px)}
+.cf-ways small{display:block;margin-bottom:3px;color:#a9b8da;font:500 11px 'DM Mono',monospace;letter-spacing:.06em}
+.cf-ways b{display:block;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.cf-ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(159,193,255,.16);color:#cfe0ff}
+.cf-ic.is-wa,.dock-ic.is-wa{background:rgba(46,230,197,.16);color:#2EE6C5}
+.cf-base{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px;padding:26px max(7%,calc((100vw - 1450px)/2));border-top:1px solid rgba(255,255,255,.08)}
+.cf-brand img{height:42px;width:auto;display:block}
+.cf-base nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-right:auto;font-size:13px}
+.cf-base nav a{color:#dce7f7;text-decoration:none;opacity:.85}
+.cf-base nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.cf-base p{margin:0;color:#a9b8da;font-size:12px;opacity:1;max-width:none}
+@media(max-width:900px){.cf-band{grid-template-columns:1fr;padding:56px 20px}.cf-base{padding:24px 20px}}
+@media(max-width:560px){.cf-ways{grid-template-columns:1fr}}
+
+/* Floating dock */
+.dock{position:fixed;z-index:40;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.dock-toggle{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:0 20px 0 16px;border:0;border-radius:999px;cursor:pointer;
+  background:#D9A84E;color:#071027;font:700 14px var(--sans);box-shadow:0 14px 30px -10px rgba(2,13,33,.6);transition:transform .25s,background-color .25s}
+.dock-toggle:hover{background:#F2C56B;transform:translateY(-2px)}
+.dock-menu{width:260px;padding:10px;border-radius:20px;background:#0b2453;border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 50px -16px rgba(0,0,0,.6);
+  animation:dock-in .25s cubic-bezier(.2,.8,.2,1)}
+@keyframes dock-in{from{opacity:0;transform:translateY(8px) scale(.98)}}
+.dock-menu a,.dock-menu button{display:flex;align-items:center;gap:12px;width:100%;padding:10px;border:0;border-radius:12px;background:none;color:#fff;
+  font:600 14px var(--sans);text-align:left;text-decoration:none;cursor:pointer}
+.dock-menu a:hover,.dock-menu button:hover{background:rgba(255,255,255,.08)}
+.dock-ic{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:rgba(159,193,255,.16);color:#cfe0ff}
+.dock-ic.is-gold{background:rgba(217,168,78,.2);color:#F2C56B}
+.dock-menu p{display:flex;align-items:center;gap:6px;margin:6px 10px 4px;color:#a9b8da;font-size:12px}
+@media(max-width:600px){.dock{right:14px;bottom:14px}.dock-toggle span{display:none}.dock-toggle{width:54px;padding:0;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.dock-menu{animation:none}}

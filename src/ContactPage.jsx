@@ -1,0 +1,101 @@
+import React, {useMemo, useState} from 'react';
+import {ArrowUpRight, Phone, MessageCircle, Mail, MapPin, Check} from 'lucide-react';
+import {CONTACT} from './contactInfo.js';
+import {plannerBrief} from './WhatWeBuild.jsx';
+import './contact-page.css';
+
+const TYPES = ['Home', 'Commercial', 'Pre-fab', 'Industrial', 'Layout', 'Farmhouse', 'Green build', 'Not sure yet'];
+const FROM_PLANNER = {Residential: 'Home', Commercial: 'Commercial', 'Pre-fab': 'Pre-fab', Industrial: 'Industrial', Layout: 'Layout', Farmhouse: 'Farmhouse'};
+const WHEN = ['Within 3 months', 'In 3–12 months', 'Just exploring'];
+const PLANNER_WHEN = {soon: WHEN[0], later: WHEN[1], exploring: WHEN[2]};
+
+/* Contact page: contact options on the left, a short enquiry form on the right, all on one screen.
+   There is no form backend yet: sending opens WhatsApp (or email) with the enquiry written out,
+   so nothing is lost. Swap `send` for a real API call when one exists. */
+export default function ContactPage(){
+  const brief = plannerBrief.current;
+  const [form, setForm] = useState(() => ({
+    type: FROM_PLANNER[brief?.type] || 'Home',
+    name: '', phone: '', place: '',
+    when: PLANNER_WHEN[brief?.when] || WHEN[0],
+    note: brief?.summary || '',
+  }));
+  const [errors, setErrors] = useState({});
+  const [sent, setSent] = useState(null);
+  const set = k => e => setForm(f => ({...f, [k]: e.target.value}));
+
+  const message = useMemo(() => [
+    'Hi MRS Builders, I would like to discuss a project.',
+    `Project: ${form.type}`,
+    `Name: ${form.name}`, `Phone: ${form.phone}`,
+    form.place && `Location: ${form.place}`,
+    `Start: ${form.when}`,
+    form.note && `Details: ${form.note}`,
+  ].filter(Boolean).join('\n'), [form]);
+  const waHref = CONTACT.whatsappHref.split('?')[0] + '?text=' + encodeURIComponent(message);
+  const mailHref = `mailto:${CONTACT.email}?subject=${encodeURIComponent(`Project enquiry: ${form.type}`)}&body=${encodeURIComponent(message)}`;
+
+  const send = e => {
+    e.preventDefault();
+    const err = {};
+    if (!form.name.trim()) err.name = 'Please add your name.';
+    if (form.phone.replace(/\D/g, '').length < 10) err.phone = 'Please add a 10-digit phone number.';
+    setErrors(err);
+    if (Object.keys(err).length) return;
+    window.open(waHref, '_blank', 'noopener');
+    setSent({name: form.name.trim().split(' ')[0]});
+    plannerBrief.current = null;
+  };
+
+  return <section className="ct" aria-labelledby="ct-title">
+    <div className="ct-left">
+      <p className="ct-eyebrow">CONTACT</p>
+      <h1 id="ct-title">Let's talk about <em>your build.</em></h1>
+      <p className="ct-lead">Tell us what you're planning. A real person from the team calls you back, usually within one working day.</p>
+      <ul className="ct-ways">
+        <li><a href={CONTACT.phoneHref}><Phone size={18}/><span><small>Call</small><b>{CONTACT.phoneDisplay}</b></span></a></li>
+        <li><a href={CONTACT.whatsappHref} target="_blank" rel="noreferrer" className="is-wa"><MessageCircle size={18}/><span><small>WhatsApp</small><b>Message us</b></span></a></li>
+        <li><a href={`mailto:${CONTACT.email}`}><Mail size={18}/><span><small>Email</small><b>{CONTACT.email}</b></span></a></li>
+        <li><a href={CONTACT.mapsHref} target="_blank" rel="noreferrer"><MapPin size={18}/><span><small>Visit · {CONTACT.hours}</small><b>{CONTACT.addressLines[0]}, Mysuru</b></span></a></li>
+      </ul>
+      <ol className="ct-next" aria-label="What happens next">
+        <li><b>Call back</b><span>We understand your plot, budget and timing.</span></li>
+        <li><b>Site visit</b><span>We walk the site with you.</span></li>
+        <li><b>Plan &amp; estimate</b><span>Drawings and an itemised estimate.</span></li>
+      </ol>
+    </div>
+
+    <div className="ct-card">
+      {sent ? <div className="ct-done" role="status">
+        <span className="ct-done-ic"><Check size={26}/></span>
+        <h2>Thanks, {sent.name}.</h2>
+        <p>WhatsApp has opened with your enquiry written out. Press send there and we'll get back to you within one working day.</p>
+        <div className="ct-done-row">
+          <a className="ct-btn" href={waHref} target="_blank" rel="noreferrer">Open WhatsApp again <ArrowUpRight size={16}/></a>
+          <a className="ct-btn ct-btn-ghost" href={mailHref}>Email it instead</a>
+        </div>
+        <button className="ct-link" onClick={() => setSent(null)}>Edit my enquiry</button>
+      </div> :
+      <form onSubmit={send} noValidate>
+        <h2>Request a call back</h2>
+        <fieldset className="ct-types">
+          <legend>What are you building?</legend>
+          <div className="ct-chips">{TYPES.map(t => <label key={t} className="ct-chip"><input type="radio" name="ct-type" id={`ct-type-${t.replace(/\W+/g, '-').toLowerCase()}`} value={t} checked={form.type === t} onChange={set('type')}/><span>{t}</span></label>)}</div>
+        </fieldset>
+        <div className="ct-row">
+          <label className="ct-field">Your name<input id="ct-name" autoComplete="name" value={form.name} onChange={set('name')} aria-invalid={!!errors.name} aria-describedby={errors.name ? 'ct-name-err' : undefined}/>{errors.name && <em id="ct-name-err">{errors.name}</em>}</label>
+          <label className="ct-field">Phone / WhatsApp<input id="ct-phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="98xxx xxxxx" value={form.phone} onChange={set('phone')} aria-invalid={!!errors.phone} aria-describedby={errors.phone ? 'ct-phone-err' : undefined}/>{errors.phone && <em id="ct-phone-err">{errors.phone}</em>}</label>
+        </div>
+        <div className="ct-row">
+          <label className="ct-field">Plot location<input id="ct-place" placeholder="e.g. Vijayanagar, Mysuru" value={form.place} onChange={set('place')}/></label>
+          <label className="ct-field">When to start<select id="ct-when" value={form.when} onChange={set('when')}>{WHEN.map(w => <option key={w}>{w}</option>)}</select></label>
+        </div>
+        <label className="ct-field"><span className="ct-lbl">Anything else? <i>(optional)</i></span><textarea id="ct-note" rows={2} placeholder="Plot size, floors, budget range…" value={form.note} onChange={set('note')}/></label>
+        <div className="ct-submit">
+          <button className="ct-btn" type="submit">Send enquiry <ArrowUpRight size={16}/></button>
+          <span>Opens WhatsApp with your details ready to send.</span>
+        </div>
+      </form>}
+    </div>
+  </section>;
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+
+_to_delete/
+MRS Codex/
+Push to GitHub.command
+push-log.txt
+Claude outputs/

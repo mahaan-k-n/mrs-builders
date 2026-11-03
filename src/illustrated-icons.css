@@ -1,0 +1,21 @@
+.standards-grid .principle-emoji{
+  width:62px;
+  height:62px;
+  display:grid;
+  place-items:center;
+  align-self:start;
+  flex:0 0 auto;
+  font:45px/1 "Apple Color Emoji","Segoe UI Emoji",sans-serif;
+  filter:drop-shadow(0 8px 11px #001f1850);
+}
+
+.standards-grid article:nth-child(2) .principle-emoji{font-size:51px}
+.standards-grid article:nth-child(5) .principle-emoji,
+.standards-grid article:nth-child(6) .principle-emoji{font-size:47px}
+
+@media(max-width:760px){
+  .standards-grid .principle-emoji{width:48px;height:48px;font-size:36px}
+  .standards-grid article:nth-child(2) .principle-emoji{font-size:40px}
+  .standards-grid article:nth-child(5) .principle-emoji,
+  .standards-grid article:nth-child(6) .principle-emoji{font-size:38px}
+}

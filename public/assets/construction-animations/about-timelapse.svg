@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="tl-root" viewBox="0 0 600 400" width="600" height="400" role="img" aria-labelledby="tl-title tl-desc">
+<title id="tl-title">Structure assembling in time-lapse</title>
+<desc id="tl-desc">Time-lapse of a building frame: columns rise, beams and glass go in while the sun crosses the sky, then the lights come on at night.</desc>
+<style>
+/* Colours: edit these to restyle the whole animation */
+.tl-root {
+  --line: #EAF2FF; --amber: #FFC233; --orange: #FF8A3D; --coral: #FF5D73;
+  --mint: #2EE6C5; --lime: #C6F432; --sky: #6FD3FF; --steel: #9FB4D9; --dark: #0E1A3A;
+}
+@keyframes tl-sun {
+  0.0% { transform: rotate(-78deg); opacity: 0 }
+  3.333% { transform: rotate(-74deg); opacity: 1 }
+  71.667% { transform: rotate(74deg); opacity: 1 }
+  76.667% { transform: rotate(80deg); opacity: 0 }
+  100.0% { transform: rotate(-78deg); opacity: 0 }
+}
+@keyframes tl-shadow {
+  0.0% { transform: skewX(40deg); opacity: 0 }
+  3.333% { transform: skewX(38deg); opacity: 0.22 }
+  71.667% { transform: skewX(-38deg); opacity: 0.22 }
+  76.667% { transform: skewX(-40deg); opacity: 0 }
+  100.0% { transform: skewX(40deg); opacity: 0 }
+}
+@keyframes tl-night {
+  0.0% { opacity: 0 }
+  70.0% { opacity: 0 }
+  78.333% { opacity: 1 }
+  92.5% { opacity: 1 }
+  99.167% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+@keyframes tl-c0 {
+  0.0% { transform: scaleY(0); opacity: 1 }
+  2.5% { transform: scaleY(0); opacity: 1 }
+  10.0% { transform: scaleY(1); opacity: 1 }
+  92.5% { transform: scaleY(1); opacity: 1 }
+  98.333% { transform: scaleY(1); opacity: 0 }
+  100.0% { transform: scaleY(0); opacity: 0 }
+}
+.tl-c0 { transform-box: fill-box; transform-origin: 50% 100%; animation: tl-c0 12.0s ease-out infinite; }
+@keyframes tl-c1 {
+  0.0% { transform: scaleY(0); opacity: 1 }
+  6.25% { transform: scaleY(0); opacity: 1 }
+  13.75% { transform: scaleY(1); opacity: 1 }
+  92.5% { transform: scaleY(1); opacity: 1 }
+  98.333% { transform: scaleY(1); opacity: 0 }
+  100.0% { transform: scaleY(0); opacity: 0 }
+}
+.tl-c1 { transform-box: fill-box; transform-origin: 50% 100%; animation: tl-c1 12.0s ease-out infinite; }
+@keyframes tl-c2 {
+  0.0% { transform: scaleY(0); opacity: 1 }
+  10.0% { transform: scaleY(0); opacity: 1 }
+  17.5% { transform: scaleY(1); opacity: 1 }
+  92.5% { transform: scaleY(1); opacity: 1 }
+  98.333% { transform: scaleY(1); opacity: 0 }
+  100.0% { transform: scaleY(0); opacity: 0 }
+}
+.tl-c2 { transform-box: fill-box; transform-origin: 50% 100%; animation: tl-c2 12.0s ease-out infinite; }
+@keyframes tl-c3 {
+  0.0% { transform: scaleY(0); opacity: 1 }
+  13.75% { transform: scaleY(0); opacity: 1 }
+  21.25% { transform: scaleY(1); opacity: 1 }
+  92.5% { transform: scaleY(1); opacity: 1 }
+  98.333% { transform: scaleY(1); opacity: 0 }
+  100.0% { transform: scaleY(0); opacity: 0 }
+}
+.tl-c3 { transform-box: fill-box; transform-origin: 50% 100%; animation: tl-c3 12.0s ease-out infinite; }
+@keyframes tl-b0 {
+  0.0% { transform: scaleX(0); opacity: 1 }
+  21.667% { transform: scaleX(0); opacity: 1 }
+  26.667% { transform: scaleX(1); opacity: 1 }
+  92.5% { transform: scaleX(1); opacity: 1 }
+  98.333% { transform: scaleX(1); opacity: 0 }
+  100.0% { transform: scaleX(0); opacity: 0 }
+}
+.tl-b0 { transform-box: fill-box; transform-origin: 0% 50%; animation: tl-b0 12.0s ease-in-out infinite; }
+@keyframes tl-b1 {
+  0.0% { transform: scaleX(0); opacity: 1 }
+  26.25% { transform: scaleX(0); opacity: 1 }
+  31.25% { transform: scaleX(1); opacity: 1 }
+  92.5% { transform: scaleX(1); opacity: 1 }
+  98.333% { transform: scaleX(1); opacity: 0 }
+  100.0% { transform: scaleX(0); opacity: 0 }
+}
+.tl-b1 { transform-box: fill-box; transform-origin: 0% 50%; animation: tl-b1 12.0s ease-in-out infinite; }
+@keyframes tl-b2 {
+  0.0% { transform: scaleX(0); opacity: 1 }
+  30.833% { transform: scaleX(0); opacity: 1 }
+  35.833% { transform: scaleX(1); opacity: 1 }
+  92.5% { transform: scaleX(1); opacity: 1 }
+  98.333% { transform: scaleX(1); opacity: 0 }
+  100.0% { transform: scaleX(0); opacity: 0 }
+}
+.tl-b2 { transform-box: fill-box; transform-origin: 0% 50%; animation: tl-b2 12.0s ease-in-out infinite; }
+@keyframes tl-b3 {
+  0.0% { transform: scaleX(0); opacity: 1 }
+  35.417% { transform: scaleX(0); opacity: 1 }
+  40.417% { transform: scaleX(1); opacity: 1 }
+  92.5% { transform: scaleX(1); opacity: 1 }
+  98.333% { transform: scaleX(1); opacity: 0 }
+  100.0% { transform: scaleX(0); opacity: 0 }
+}
+.tl-b3 { transform-box: fill-box; transform-origin: 0% 50%; animation: tl-b3 12.0s ease-in-out infinite; }
+@keyframes tl-p0 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  41.667% { transform: translateY(6px); opacity: 0 }
+  45.0% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p0 { animation: tl-p0 12.0s ease-out infinite; }
+@keyframes tl-l0 {
+  0.0% { opacity: 0 }
+  78.25% { opacity: 0 }
+  79.5% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l0 { opacity: 0; animation: tl-l0 12.0s steps(1, end) infinite; }
+@keyframes tl-p1 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  43.5% { transform: translateY(6px); opacity: 0 }
+  46.833% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p1 { animation: tl-p1 12.0s ease-out infinite; }
+@keyframes tl-l1 {
+  0.0% { opacity: 0 }
+  82.583% { opacity: 0 }
+  83.833% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l1 { opacity: 0; animation: tl-l1 12.0s steps(1, end) infinite; }
+@keyframes tl-p2 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  45.333% { transform: translateY(6px); opacity: 0 }
+  48.667% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p2 { animation: tl-p2 12.0s ease-out infinite; }
+@keyframes tl-l2 {
+  0.0% { opacity: 0 }
+  75.0% { opacity: 0 }
+  76.25% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l2 { opacity: 0; animation: tl-l2 12.0s steps(1, end) infinite; }
+@keyframes tl-p3 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  47.167% { transform: translateY(6px); opacity: 0 }
+  50.5% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p3 { animation: tl-p3 12.0s ease-out infinite; }
+@keyframes tl-l3 {
+  0.0% { opacity: 0 }
+  85.833% { opacity: 0 }
+  87.083% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l3 { opacity: 0; animation: tl-l3 12.0s steps(1, end) infinite; }
+@keyframes tl-p4 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  49.0% { transform: translateY(6px); opacity: 0 }
+  52.333% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p4 { animation: tl-p4 12.0s ease-out infinite; }
+@keyframes tl-l4 {
+  0.0% { opacity: 0 }
+  80.417% { opacity: 0 }
+  81.667% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l4 { opacity: 0; animation: tl-l4 12.0s steps(1, end) infinite; }
+@keyframes tl-p5 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  50.833% { transform: translateY(6px); opacity: 0 }
+  54.167% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p5 { animation: tl-p5 12.0s ease-out infinite; }
+@keyframes tl-l5 {
+  0.0% { opacity: 0 }
+  76.083% { opacity: 0 }
+  77.333% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l5 { opacity: 0; animation: tl-l5 12.0s steps(1, end) infinite; }
+@keyframes tl-p6 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  52.667% { transform: translateY(6px); opacity: 0 }
+  56.0% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p6 { animation: tl-p6 12.0s ease-out infinite; }
+@keyframes tl-l6 {
+  0.0% { opacity: 0 }
+  83.667% { opacity: 0 }
+  84.917% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l6 { opacity: 0; animation: tl-l6 12.0s steps(1, end) infinite; }
+@keyframes tl-p7 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  54.5% { transform: translateY(6px); opacity: 0 }
+  57.833% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p7 { animation: tl-p7 12.0s ease-out infinite; }
+@keyframes tl-l7 {
+  0.0% { opacity: 0 }
+  86.917% { opacity: 0 }
+  88.167% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l7 { opacity: 0; animation: tl-l7 12.0s steps(1, end) infinite; }
+@keyframes tl-p8 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  56.333% { transform: translateY(6px); opacity: 0 }
+  59.667% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p8 { animation: tl-p8 12.0s ease-out infinite; }
+@keyframes tl-l8 {
+  0.0% { opacity: 0 }
+  77.167% { opacity: 0 }
+  78.417% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l8 { opacity: 0; animation: tl-l8 12.0s steps(1, end) infinite; }
+@keyframes tl-p9 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  58.167% { transform: translateY(6px); opacity: 0 }
+  61.5% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p9 { animation: tl-p9 12.0s ease-out infinite; }
+@keyframes tl-l9 {
+  0.0% { opacity: 0 }
+  81.5% { opacity: 0 }
+  82.75% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l9 { opacity: 0; animation: tl-l9 12.0s steps(1, end) infinite; }
+@keyframes tl-p10 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  60.0% { transform: translateY(6px); opacity: 0 }
+  63.333% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p10 { animation: tl-p10 12.0s ease-out infinite; }
+@keyframes tl-l10 {
+  0.0% { opacity: 0 }
+  84.75% { opacity: 0 }
+  86.0% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l10 { opacity: 0; animation: tl-l10 12.0s steps(1, end) infinite; }
+@keyframes tl-p11 {
+  0.0% { transform: translateY(6px); opacity: 0 }
+  61.833% { transform: translateY(6px); opacity: 0 }
+  65.167% { transform: translateY(0px); opacity: 1 }
+  92.5% { transform: translateY(0px); opacity: 1 }
+  98.333% { transform: translateY(0px); opacity: 0 }
+  100.0% { transform: translateY(6px); opacity: 0 }
+}
+.tl-p11 { animation: tl-p11 12.0s ease-out infinite; }
+@keyframes tl-l11 {
+  0.0% { opacity: 0 }
+  79.333% { opacity: 0 }
+  80.583% { opacity: 0.85 }
+  92.5% { opacity: 0.85 }
+  98.333% { opacity: 0 }
+  100.0% { opacity: 0 }
+}
+.tl-l11 { opacity: 0; animation: tl-l11 12.0s steps(1, end) infinite; }
+
+.tl-sun { transform-box: view-box; transform-origin: 300px 360px; animation: tl-sun 12.0s linear infinite; }
+.tl-shadow { transform-box: fill-box; transform-origin: 50% 0%; animation: tl-shadow 12.0s linear infinite; }
+.tl-night { opacity: 0; animation: tl-night 12.0s ease-in-out infinite; }
+.tl-cloud { animation: tl-drift 50s linear infinite; }
+@keyframes tl-drift { from { transform: translateX(-140px); } to { transform: translateX(640px); } }
+.tl-twinkle { animation: tl-tw 1.6s ease-in-out infinite alternate; }
+@keyframes tl-tw { to { opacity: .2; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-root * { animation: none !important; }
+}
+</style>
+<rect x="0" y="350" width="600" height="50" fill="#fff" opacity=".06"/>
+  <path d="M0 350 H600" stroke="var(--line)" stroke-opacity=".45" stroke-width="2"/>
+  <g class="tl-night"><circle class="tl-twinkle" cx="60" cy="60" r="1.6" fill="#fff" style="animation-delay:0s"/><circle class="tl-twinkle" cx="130" cy="40" r="1.6" fill="#fff" style="animation-delay:0.5s"/><circle class="tl-twinkle" cx="470" cy="52" r="1.6" fill="#fff" style="animation-delay:0.9s"/><circle class="tl-twinkle" cx="540" cy="90" r="1.6" fill="#fff" style="animation-delay:0.2s"/><circle class="tl-twinkle" cx="90" cy="120" r="1.6" fill="#fff" style="animation-delay:1.1s"/><circle class="tl-twinkle" cx="510" cy="30" r="1.6" fill="#fff" style="animation-delay:0.7s"/><circle cx="470" cy="80" r="16" fill="#FFF3C4"/><circle cx="478" cy="74" r="14" fill="#1E3A8A" opacity=".0"/></g>
+  <g class="tl-sun"><circle cx="300" cy="80" r="22" fill="var(--amber)"/><circle cx="300" cy="80" r="34" fill="var(--amber)" opacity=".18"/></g>
+  <g transform="translate(0 40)"><g class="tl-cloud"><path d="M18 40h86a14 14 0 0 0 0-28 22 22 0 0 0-42-6A16 16 0 0 0 34 18 11 11 0 0 0 18 40z" fill="#fff" opacity=".18"/></g></g>
+  <rect class="tl-shadow" x="180" y="350" width="240" height="14" fill="#000" opacity=".2"/>
+  <g><g class="tl-p0"><rect x="185" y="294" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M193 338 L211 302" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p1"><rect x="265" y="294" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M273 338 L291 302" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p2"><rect x="345" y="294" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M353 338 L371 302" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p3"><rect x="185" y="234" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M193 278 L211 242" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p4"><rect x="265" y="234" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M273 278 L291 242" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p5"><rect x="345" y="234" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M353 278 L371 242" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p6"><rect x="185" y="174" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M193 218 L211 182" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p7"><rect x="265" y="174" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M273 218 L291 182" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p8"><rect x="345" y="174" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M353 218 L371 182" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p9"><rect x="185" y="114" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M193 158 L211 122" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p10"><rect x="265" y="114" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M273 158 L291 122" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g><g class="tl-p11"><rect x="345" y="114" width="70" height="52" rx="2" fill="var(--sky)" fill-opacity=".38" stroke="var(--sky)" stroke-width="1.2"/><path d="M353 158 L371 122" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".8"/></g></g>
+  <g><rect class="tl-l0" x="193" y="302" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l1" x="273" y="302" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l2" x="353" y="302" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l3" x="193" y="242" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l4" x="273" y="242" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l5" x="353" y="242" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l6" x="193" y="182" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l7" x="273" y="182" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l8" x="353" y="182" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l9" x="193" y="122" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l10" x="273" y="122" width="54" height="36" rx="2" fill="var(--amber)"/><rect class="tl-l11" x="353" y="122" width="54" height="36" rx="2" fill="var(--amber)"/></g>
+  <g><rect class="tl-c0" x="177" y="100" width="6" height="250" rx="1.5" fill="var(--line)"/><rect class="tl-c1" x="257" y="100" width="6" height="250" rx="1.5" fill="var(--line)"/><rect class="tl-c2" x="337" y="100" width="6" height="250" rx="1.5" fill="var(--line)"/><rect class="tl-c3" x="417" y="100" width="6" height="250" rx="1.5" fill="var(--line)"/><rect class="tl-b0" x="172" y="287" width="256" height="6" rx="1.5" fill="var(--amber)"/><rect class="tl-b1" x="172" y="227" width="256" height="6" rx="1.5" fill="var(--amber)"/><rect class="tl-b2" x="172" y="167" width="256" height="6" rx="1.5" fill="var(--amber)"/><rect class="tl-b3" x="172" y="107" width="256" height="6" rx="1.5" fill="var(--amber)"/></g>
+  <path d="M90 350 V200 M100 350 V200 M60 200 H150 M95 200 L150 214 M95 200 L60 210" stroke="var(--steel)" stroke-width="2.5" opacity=".6"/>
+</svg>

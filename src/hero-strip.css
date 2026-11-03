@@ -1,0 +1,70 @@
+/* Homepage hero: copy on the left, 3D house on the right, one animated site strip along the bottom.
+   The house and the strip share one ground line, so the crane, the truck and the house all stand on the same road.
+   Strip artwork is 1600x300 with its ground line at y=236, i.e. 64/300 of its height above the bottom edge. */
+.reference-intro.refreshed-hero.has-site-strip{
+  --hero-pad:max(7%,calc((100vw - 1450px)/2));
+  --strip-h:calc(100vw * 300 / 1600);
+  --ground:calc(var(--strip-h) * 64 / 300);
+  display:block;position:relative;overflow:hidden;
+  height:100svh;min-height:calc(560px + var(--strip-h));max-height:none;
+  padding:calc(76px + clamp(24px,5vh,60px)) var(--hero-pad) 0;
+  background:
+    radial-gradient(48% 62% at 74% 48%,rgba(36,95,177,.62),rgba(6,26,58,0) 72%),
+    linear-gradient(180deg,#061a3a 0%,#08275a 78%,#0a2b63 100%);
+}
+.has-site-strip .hero-architecture,.has-site-strip .home-motion-lane{display:none}
+
+/* Copy */
+.reference-intro.has-site-strip .reference-copy{position:relative;z-index:4;width:min(600px,44vw);max-width:none;padding-top:0}
+.reference-intro.has-site-strip .reference-copy h1{font-size:clamp(42px,4.1vw,64px)!important;margin-bottom:20px!important}
+.reference-intro.has-site-strip .hero-category{margin-bottom:22px!important}
+.reference-intro.has-site-strip .hero-progress{margin-top:30px;transform:none!important}
+
+/* 3D house: its plinth sits exactly on the strip's ground line */
+.has-site-strip .hero-house{
+  --drop:10.8%;
+  position:absolute;z-index:2;right:var(--hero-pad);bottom:calc(var(--ground) - 2px);
+  width:min(47vw,700px);margin:0;pointer-events:none;
+}
+.has-site-strip .hero-house[data-kind="Commercial"]{--drop:9.1%}
+.has-site-strip .hero-house[data-kind="Pre-Fabricated"]{--drop:7.6%}
+.has-site-strip .hero-house[data-kind="Industrial"]{--drop:18%}
+.has-site-strip .hero-house-img{
+  display:block;width:100%;height:auto;transform:translateY(var(--drop));
+  filter:drop-shadow(0 22px 22px rgba(2,13,33,.42));
+  animation:hero-house-in .8s cubic-bezier(.2,.8,.2,1) both;
+}
+/* Pre-fab and industrial renders have a dark studio backdrop instead of transparency */
+.has-site-strip .hero-house[data-kind="Pre-Fabricated"] .hero-house-img,
+.has-site-strip .hero-house[data-kind="Industrial"] .hero-house-img{
+  mix-blend-mode:lighten;filter:none;
+  -webkit-mask-image:radial-gradient(ellipse 64% 62% at 50% 50%,#000 62%,transparent 100%);
+          mask-image:radial-gradient(ellipse 64% 62% at 50% 50%,#000 62%,transparent 100%);
+}
+@keyframes hero-house-in{from{opacity:0;transform:translateY(calc(var(--drop) + 18px))}to{opacity:1;transform:translateY(var(--drop))}}
+.has-site-strip .hero-model-label{position:absolute;z-index:3;right:0;top:-6px;bottom:auto}
+.hero-ground-shadow{position:absolute;z-index:1;right:calc(var(--hero-pad) + 3%);bottom:calc(var(--ground) - 12px);
+  width:min(41vw,610px);height:28px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.5),rgba(0,0,0,0));pointer-events:none}
+
+/* Animated strip: full-bleed along the bottom, in front of the house so the truck drives past it */
+.hero-strip{position:absolute;z-index:3;left:0;right:0;bottom:0;height:var(--strip-h);pointer-events:none}
+.hero-strip picture,.hero-strip img{display:block;width:100%;height:100%}
+
+/* Tablet & mobile: copy, then house, then strip. Only the right part of the strip (road + truck) is shown,
+   so the crane never draws over the house. */
+@media(max-width:900px){
+  .reference-intro.refreshed-hero.has-site-strip{
+    --hero-pad:20px;--strip-h:calc(100vw * 300 / 900);
+    height:auto;min-height:0;display:flex;flex-direction:column;gap:0;padding:94px 0 0;
+  }
+  .reference-intro.has-site-strip .reference-copy{width:auto;margin:0 var(--hero-pad)}
+  .reference-intro.has-site-strip .reference-copy h1{font-size:clamp(38px,9vw,52px)!important}
+  .has-site-strip .hero-house{position:relative;right:auto;bottom:auto;align-self:center;flex:none;width:min(100% - 2 * var(--hero-pad),620px);
+    margin:30px 0 calc((var(--strip-h) - var(--ground)) * -1 - 2px)}
+  .has-site-strip .hero-model-label{display:none}
+  .hero-ground-shadow{display:none}
+  .hero-strip{position:relative;bottom:auto;flex:none;overflow:hidden}
+  .hero-strip{height:var(--strip-h)}
+  .hero-strip picture{width:177.8%;max-width:none;margin-left:-77.8%}
+}
+@media(prefers-reduced-motion:reduce){.has-site-strip .hero-house-img{animation:none}}

@@ -1,0 +1,1 @@
+.layered-scale article img{object-fit:contain!important;mix-blend-mode:normal;filter:none!important;opacity:1;transform:scale(1.26)!important}.layered-scale article.is-active img{transform:scale(1.2)!important}.layered-scale article:nth-child(6) img{transform:scale(.9)!important}.layered-scale article:nth-child(6).is-active img{transform:scale(.86)!important}

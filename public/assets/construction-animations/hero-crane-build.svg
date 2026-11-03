@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="hcb-root" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="hcb-title hcb-desc">
+<title id="hcb-title">Tower crane building a structure</title>
+<desc id="hcb-desc">A tower crane lifts steel from the yard and the building rises floor by floor, then the sequence repeats.</desc>
+<style>
+/* Colours: edit these to restyle the whole animation */
+.hcb-root {
+  --line: #EAF2FF; --amber: #FFC233; --orange: #FF8A3D; --coral: #FF5D73;
+  --mint: #2EE6C5; --lime: #C6F432; --sky: #6FD3FF; --steel: #9FB4D9; --dark: #0E1A3A;
+}
+@keyframes hcb-trolley {
+  0.0% { transform: translateX(0px) }
+  1.667% { transform: translateX(0px) }
+  6.111% { transform: translateX(0px) }
+  11.667% { transform: translateX(180px) }
+  18.889% { transform: translateX(180px) }
+  21.667% { transform: translateX(0px) }
+  23.889% { transform: translateX(0px) }
+  28.333% { transform: translateX(0px) }
+  33.889% { transform: translateX(180px) }
+  41.111% { transform: translateX(180px) }
+  43.889% { transform: translateX(0px) }
+  46.111% { transform: translateX(0px) }
+  50.556% { transform: translateX(0px) }
+  56.111% { transform: translateX(180px) }
+  63.333% { transform: translateX(180px) }
+  66.111% { transform: translateX(0px) }
+  68.333% { transform: translateX(0px) }
+  72.778% { transform: translateX(0px) }
+  78.333% { transform: translateX(180px) }
+  85.556% { transform: translateX(180px) }
+  88.333% { transform: translateX(0px) }
+  100.0% { transform: translateX(0px) }
+}
+@keyframes hcb-hook {
+  0.0% { transform: translateY(202.0px) }
+  1.667% { transform: translateY(202.0px) }
+  6.111% { transform: translateY(-42.0px) }
+  11.667% { transform: translateY(-42.0px) }
+  15.556% { transform: translateY(138.0px) }
+  16.222% { transform: translateY(138.0px) }
+  18.889% { transform: translateY(-42.0px) }
+  21.667% { transform: translateY(-42.0px) }
+  23.889% { transform: translateY(202.0px) }
+  23.89% { transform: translateY(202.0px) }
+  28.333% { transform: translateY(-42.0px) }
+  33.889% { transform: translateY(-42.0px) }
+  37.778% { transform: translateY(98.0px) }
+  38.444% { transform: translateY(98.0px) }
+  41.111% { transform: translateY(-42.0px) }
+  43.889% { transform: translateY(-42.0px) }
+  46.111% { transform: translateY(202.0px) }
+  46.112% { transform: translateY(202.0px) }
+  50.556% { transform: translateY(-42.0px) }
+  56.111% { transform: translateY(-42.0px) }
+  60.0% { transform: translateY(58.0px) }
+  60.667% { transform: translateY(58.0px) }
+  63.333% { transform: translateY(-42.0px) }
+  66.111% { transform: translateY(-42.0px) }
+  68.333% { transform: translateY(202.0px) }
+  68.334% { transform: translateY(202.0px) }
+  72.778% { transform: translateY(-42.0px) }
+  78.333% { transform: translateY(-42.0px) }
+  82.222% { transform: translateY(18.0px) }
+  82.889% { transform: translateY(18.0px) }
+  85.556% { transform: translateY(-42.0px) }
+  88.333% { transform: translateY(-42.0px) }
+  90.556% { transform: translateY(202.0px) }
+  100.0% { transform: translateY(202.0px) }
+}
+@keyframes hcb-cable {
+  0.0% { transform: scaleY(3.020) }
+  1.667% { transform: scaleY(3.020) }
+  6.111% { transform: scaleY(0.580) }
+  11.667% { transform: scaleY(0.580) }
+  15.556% { transform: scaleY(2.380) }
+  16.222% { transform: scaleY(2.380) }
+  18.889% { transform: scaleY(0.580) }
+  21.667% { transform: scaleY(0.580) }
+  23.889% { transform: scaleY(3.020) }
+  23.89% { transform: scaleY(3.020) }
+  28.333% { transform: scaleY(0.580) }
+  33.889% { transform: scaleY(0.580) }
+  37.778% { transform: scaleY(1.980) }
+  38.444% { transform: scaleY(1.980) }
+  41.111% { transform: scaleY(0.580) }
+  43.889% { transform: scaleY(0.580) }
+  46.111% { transform: scaleY(3.020) }
+  46.112% { transform: scaleY(3.020) }
+  50.556% { transform: scaleY(0.580) }
+  56.111% { transform: scaleY(0.580) }
+  60.0% { transform: scaleY(1.580) }
+  60.667% { transform: scaleY(1.580) }
+  63.333% { transform: scaleY(0.580) }
+  66.111% { transform: scaleY(0.580) }
+  68.333% { transform: scaleY(3.020) }
+  68.334% { transform: scaleY(3.020) }
+  72.778% { transform: scaleY(0.580) }
+  78.333% { transform: scaleY(0.580) }
+  82.222% { transform: scaleY(1.180) }
+  82.889% { transform: scaleY(1.180) }
+  85.556% { transform: scaleY(0.580) }
+  88.333% { transform: scaleY(0.580) }
+  90.556% { transform: scaleY(3.020) }
+  100.0% { transform: scaleY(3.020) }
+}
+@keyframes hcb-load {
+  0.0% { opacity: 1 }
+  1.667% { opacity: 1 }
+  16.0% { opacity: 1 }
+  16.111% { opacity: 0 }
+  23.778% { opacity: 0 }
+  23.889% { opacity: 1 }
+  23.89% { opacity: 1 }
+  38.222% { opacity: 1 }
+  38.333% { opacity: 0 }
+  46.0% { opacity: 0 }
+  46.111% { opacity: 1 }
+  46.112% { opacity: 1 }
+  60.444% { opacity: 1 }
+  60.556% { opacity: 0 }
+  68.222% { opacity: 0 }
+  68.333% { opacity: 1 }
+  68.334% { opacity: 1 }
+  82.667% { opacity: 1 }
+  82.778% { opacity: 0 }
+  90.444% { opacity: 0 }
+  90.556% { opacity: 1 }
+  100.0% { opacity: 1 }
+}
+@keyframes hcb-f3 {
+  0.0% { transform: scaleY(0); opacity: 1 }
+  15.278% { transform: scaleY(0); opacity: 1 }
+  18.333% { transform: scaleY(1); opacity: 1 }
+  93.333% { transform: scaleY(1); opacity: 1 }
+  97.5% { transform: scaleY(1); opacity: 0 }
+  97.778% { transform: scaleY(0); opacity: 0 }
+  100.0% { transform: scaleY(0); opacity: 1 }
+}
+@keyframes hcb-f4 {
+  0.0% { transform: scaleY(0); opacity: 1 }
+  37.5% { transform: scaleY(0); opacity: 1 }
+  40.556% { transform: scaleY(1); opacity: 1 }
+  93.333% { transform: scaleY(1); opacity: 1 }
+  97.5% { transform: scaleY(1); opacity: 0 }
+  97.778% { transform: scaleY(0); opacity: 0 }
+  100.0% { transform: scaleY(0); opacity: 1 }
+}
+@keyframes hcb-f5 {
+  0.0% { transform: scaleY(0); opacity: 1 }
+  59.722% { transform: scaleY(0); opacity: 1 }
+  62.778% { transform: scaleY(1); opacity: 1 }
+  93.333% { transform: scaleY(1); opacity: 1 }
+  97.5% { transform: scaleY(1); opacity: 0 }
+  97.778% { transform: scaleY(0); opacity: 0 }
+  100.0% { transform: scaleY(0); opacity: 1 }
+}
+@keyframes hcb-f6 {
+  0.0% { transform: scaleY(0); opacity: 1 }
+  81.944% { transform: scaleY(0); opacity: 1 }
+  85.0% { transform: scaleY(1); opacity: 1 }
+  93.333% { transform: scaleY(1); opacity: 1 }
+  97.5% { transform: scaleY(1); opacity: 0 }
+  97.778% { transform: scaleY(0); opacity: 0 }
+  100.0% { transform: scaleY(0); opacity: 1 }
+}
+@keyframes hcb-glint {
+  0.0% { transform: translateX(-140px) skewX(-20deg); opacity: 0 }
+  83.333% { transform: translateX(-140px) skewX(-20deg); opacity: 0 }
+  83.889% { transform: translateX(-140px) skewX(-20deg); opacity: 1 }
+  90.0% { transform: translateX(300px) skewX(-20deg); opacity: 1 }
+  90.556% { transform: translateX(300px) skewX(-20deg); opacity: 0 }
+  100.0% { transform: translateX(300px) skewX(-20deg); opacity: 0 }
+}
+
+.hcb-trolley { animation: hcb-trolley 18.0s ease-in-out infinite; }
+.hcb-hook { animation: hcb-hook 18.0s ease-in-out infinite; }
+.hcb-cable { transform-box: fill-box; transform-origin: 50% 0; animation: hcb-cable 18.0s ease-in-out infinite; }
+.hcb-load { opacity: 0; animation: hcb-load 18.0s linear infinite; }
+.hcb-f3 { transform-box: fill-box; transform-origin: 50% 100%; animation: hcb-f3 18.0s ease-out infinite; }
+.hcb-f4 { transform-box: fill-box; transform-origin: 50% 100%; animation: hcb-f4 18.0s ease-out infinite; }
+.hcb-f5 { transform-box: fill-box; transform-origin: 50% 100%; animation: hcb-f5 18.0s ease-out infinite; }
+.hcb-f6 { transform-box: fill-box; transform-origin: 50% 100%; animation: hcb-f6 18.0s ease-out infinite; }
+
+.hcb-glint { opacity: 0; transform-box: fill-box; animation: hcb-glint 18.0s ease-in-out infinite; }
+.hcb-beacon { animation: hcb-blink 1.2s steps(1) infinite; }
+@keyframes hcb-blink { 50% { opacity: .15; } }
+.hcb-cloud1 { animation: hcb-drift 60s linear infinite; }
+.hcb-cloud2 { animation: hcb-drift 85s linear infinite; animation-delay: -40s; }
+@keyframes hcb-drift { from { transform: translateX(-160px); } to { transform: translateX(860px); } }
+.hcb-signal { transform-box: fill-box; transform-origin: 0% 100%; animation: hcb-signal 1s ease-in-out infinite alternate; }
+@keyframes hcb-signal { from { transform: rotate(-12deg); } to { transform: rotate(14deg); } }
+.hcb-flag { transform-box: fill-box; transform-origin: 0% 50%; animation: hcb-flag 1.4s ease-in-out infinite alternate; }
+@keyframes hcb-flag { to { transform: skewY(8deg) scaleX(.9); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hcb-root * { animation: none !important; }
+}
+</style>
+  <path d="M0 440 H800" stroke="var(--line)" stroke-opacity=".45" stroke-width="2"/>
+  <g opacity=".22">
+    <rect x="640" y="250" width="70" height="190" fill="none" stroke="var(--line)" stroke-width="2"/>
+    <path d="M640 280 H710 M640 310 H710 M640 340 H710 M640 370 H710 M640 400 H710 M663 250 V440 M687 250 V440" stroke="var(--line)" stroke-width="1"/>
+    <rect x="720" y="320" width="60" height="120" fill="none" stroke="var(--line)" stroke-width="2"/>
+    <path d="M720 350 H780 M720 380 H780 M720 410 H780" stroke="var(--line)" stroke-width="1"/>
+    <rect x="40" y="330" width="90" height="110" fill="none" stroke="var(--line)" stroke-width="2"/>
+    <path d="M40 360 H130 M40 390 H130 M40 420 H130 M70 330 V440 M100 330 V440" stroke="var(--line)" stroke-width="1"/>
+  </g>
+  <g transform="translate(0 120) scale(1.0)"><g class="hcb-cloud1"><path d="M18 40h86a14 14 0 0 0 0-28 22 22 0 0 0-42-6A16 16 0 0 0 34 18 11 11 0 0 0 18 40z" fill="#fff" opacity="0.2"/></g></g>
+  <g transform="translate(0 40) scale(0.7)"><g class="hcb-cloud2"><path d="M18 40h86a14 14 0 0 0 0-28 22 22 0 0 0-42-6A16 16 0 0 0 34 18 11 11 0 0 0 18 40z" fill="#fff" opacity="0.2"/></g></g>
+  <g class="">
+    <rect x="400" y="400" width="200" height="40" fill="var(--sky)" fill-opacity=".14" stroke="var(--line)" stroke-width="2"/>
+    <rect x="412" y="410" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M416 428 L428 413" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="458" y="410" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M462 428 L474 413" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="504" y="410" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M508 428 L520 413" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="550" y="410" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M554 428 L566 413" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+    <rect x="396" y="397" width="208" height="5" rx="1.5" fill="var(--line)"/>
+  </g><g class="">
+    <rect x="400" y="360" width="200" height="40" fill="var(--sky)" fill-opacity=".14" stroke="var(--line)" stroke-width="2"/>
+    <rect x="412" y="370" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M416 388 L428 373" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="458" y="370" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M462 388 L474 373" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="504" y="370" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M508 388 L520 373" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="550" y="370" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M554 388 L566 373" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+    <rect x="396" y="357" width="208" height="5" rx="1.5" fill="var(--line)"/>
+  </g><g class="hcb-f3">
+    <rect x="400" y="320" width="200" height="40" fill="var(--sky)" fill-opacity=".14" stroke="var(--line)" stroke-width="2"/>
+    <rect x="412" y="330" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M416 348 L428 333" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="458" y="330" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M462 348 L474 333" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="504" y="330" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M508 348 L520 333" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="550" y="330" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M554 348 L566 333" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+    <rect x="396" y="317" width="208" height="5" rx="1.5" fill="var(--line)"/>
+  </g><g class="hcb-f4">
+    <rect x="400" y="280" width="200" height="40" fill="var(--sky)" fill-opacity=".14" stroke="var(--line)" stroke-width="2"/>
+    <rect x="412" y="290" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M416 308 L428 293" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="458" y="290" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M462 308 L474 293" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="504" y="290" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M508 308 L520 293" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="550" y="290" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M554 308 L566 293" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+    <rect x="396" y="277" width="208" height="5" rx="1.5" fill="var(--line)"/>
+  </g><g class="hcb-f5">
+    <rect x="400" y="240" width="200" height="40" fill="var(--sky)" fill-opacity=".14" stroke="var(--line)" stroke-width="2"/>
+    <rect x="412" y="250" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M416 268 L428 253" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="458" y="250" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M462 268 L474 253" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="504" y="250" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M508 268 L520 253" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="550" y="250" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M554 268 L566 253" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+    <rect x="396" y="237" width="208" height="5" rx="1.5" fill="var(--line)"/>
+  </g><g class="hcb-f6">
+    <rect x="400" y="200" width="200" height="40" fill="var(--sky)" fill-opacity=".14" stroke="var(--line)" stroke-width="2"/>
+    <rect x="412" y="210" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M416 228 L428 213" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="458" y="210" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M462 228 L474 213" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="504" y="210" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M508 228 L520 213" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/><rect x="550" y="210" width="34" height="22" rx="2" fill="var(--sky)" opacity=".6"/><path d="M554 228 L566 213" stroke="var(--mint)" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+    <rect x="396" y="197" width="208" height="5" rx="1.5" fill="var(--line)"/>
+  </g>
+  <clipPath id="hcb-clip"><rect x="400" y="197" width="200" height="243"/></clipPath>
+  <g clip-path="url(#hcb-clip)"><rect class="hcb-glint" x="400" y="180" width="34" height="300" fill="#fff" fill-opacity=".35"/></g>
+  <g>
+    <rect x="290" y="424" width="60" height="5" rx="1" fill="var(--amber)"/>
+    <rect x="292" y="430" width="56" height="5" rx="1" fill="var(--steel)"/>
+    <rect x="288" y="435" width="64" height="5" rx="1" fill="var(--line)" opacity=".8"/>
+  </g>
+  <g>
+    <rect x="224" y="434" width="52" height="8" rx="2" fill="var(--amber)"/>
+    <path d="M236 440 V100 M264 440 V100" stroke="var(--amber)" stroke-width="4"/>
+    <path d="M236 440 L264 416 M236 416 H264 M264 416 L236 392 M236 392 H264 M236 392 L264 368 M236 368 H264 M264 368 L236 344 M236 344 H264 M236 344 L264 320 M236 320 H264 M264 320 L236 296 M236 296 H264 M236 296 L264 272 M236 272 H264 M264 272 L236 248 M236 248 H264 M236 248 L264 224 M236 224 H264 M264 224 L236 200 M236 200 H264 M236 200 L264 176 M236 176 H264 M264 176 L236 152 M236 152 H264 M236 152 L264 128 M236 128 H264 M264 128 L236 104 M236 104 H264" stroke="var(--amber)" stroke-width="2" fill="none"/>
+    <path d="M264 70 H716 M264 84 H716 M716 70 V84" stroke="var(--amber)" stroke-width="3"/>
+    <path d="M264 84 L290 70 M290 70 L316 84 M316 84 L342 70 M342 70 L368 84 M368 84 L394 70 M394 70 L420 84 M420 84 L446 70 M446 70 L472 84 M472 84 L498 70 M498 70 L524 84 M524 84 L550 70 M550 70 L576 84 M576 84 L602 70 M602 70 L628 84 M628 84 L654 70 M654 70 L680 84 M680 84 L706 70 M706 70 L716 84" stroke="var(--amber)" stroke-width="2" fill="none"/>
+    <path d="M160 74 H236 M160 84 H236" stroke="var(--amber)" stroke-width="3"/>
+    <rect x="158" y="86" width="36" height="26" rx="2" fill="var(--steel)"/>
+    <path d="M250 84 L250 30 M250 30 L700 70 M250 30 L166 74" stroke="var(--amber)" stroke-width="2"/>
+    <rect x="228" y="86" width="44" height="18" rx="3" fill="var(--amber)"/>
+    <rect x="255" y="90" width="13" height="10" rx="1.5" fill="var(--sky)"/>
+    <circle class="hcb-beacon" cx="250" cy="25" r="4.5" fill="var(--coral)"/>
+    <g transform="translate(716 70)"><g class="hcb-flag"><path d="M0 0 L22 5 L0 11 Z" fill="var(--coral)"/></g></g>
+  </g>
+  <g class="hcb-trolley">
+    <rect x="311" y="84" width="18" height="8" rx="2" fill="var(--line)"/>
+    <rect class="hcb-cable" x="319" y="92" width="2" height="100" fill="var(--line)"/>
+    <g class="hcb-hook">
+      <rect x="313" y="192" width="14" height="7" rx="2" fill="var(--amber)"/>
+      <path d="M320 199 v5 a4 4 0 1 1 -4 4" stroke="var(--line)" stroke-width="2" fill="none"/>
+      <g class="hcb-load">
+        <path d="M320 204 L292 214 M320 204 L348 214" stroke="var(--line)" stroke-width="1.4"/>
+        <rect x="288" y="214" width="64" height="4" rx="1" fill="var(--amber)"/>
+        <rect x="290" y="218" width="60" height="4" rx="1" fill="var(--steel)"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(372 440) scale(0.42 0.42)">
+  <g class="">
+    <path class="" d="M-5 -50 L-7 -3" stroke="#9FB4D9" stroke-width="9" stroke-linecap="round"/>
+    <path class="" d="M5 -50 L7 -3" stroke="#9FB4D9" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="-7" cy="0" rx="7" ry="3.5" fill="var(--line)"/><ellipse cx="8" cy="0" rx="7" ry="3.5" fill="var(--line)"/>
+    <path d="M-8 -88 L-12 -58" stroke="#6FD3FF" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <rect x="-15" y="-97" width="30" height="51" rx="11" fill="#FF8A3D"/>
+    <rect x="-15" y="-78" width="30" height="4" fill="#fff" opacity=".9"/>
+    <rect x="-15" y="-66" width="30" height="4" fill="#fff" opacity=".9"/>
+    <g class="">
+      <circle cx="0" cy="-110" r="12" fill="#8D5524"/>
+      <circle cx="5" cy="-111" r="1.7" fill="var(--dark)"/>
+      <path d="M-14 -110 a14 13 0 0 1 28 0 z" fill="#FFC233"/>
+      <rect x="-17" y="-112" width="35" height="4.5" rx="2.2" fill="#FFC233"/>
+    </g>
+    <g class="hcb-signal">
+      <path d="M9 -88 L20 -112" stroke="#6FD3FF" stroke-width="8" stroke-linecap="round" fill="none"/>
+      
+    </g>
+  </g>
+</g>
+</svg>

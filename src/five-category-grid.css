@@ -1,0 +1,1 @@
+@media(min-width:761px){.layered-scale{grid-template-columns:repeat(3,minmax(0,1fr))}.layered-scale article:nth-child(5){grid-column:auto}.layered-scale article:nth-child(6){grid-column:auto}}

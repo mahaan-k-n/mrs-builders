@@ -1,0 +1,233 @@
+/*
+  MRS Builders palette trials
+  Green fallback retained here for an instant revert:
+  --mrs-green-deep: #003e30;
+  --mrs-green-base: #075b4b;
+  --mrs-green-surface: #004d3b;
+*/
+:root{
+  --mrs-green-deep:#003e30;
+  --mrs-green-base:#075b4b;
+  --mrs-green-surface:#004d3b;
+  --royal-ink:#061a3a;
+  --royal-deep:#08275a;
+  --persian-blue:#174d98;
+  --sapphire:#245fb1;
+  --blue-mist:#dce7f7;
+  --warm-white:#f7f5ef;
+  --g:var(--royal-deep);
+  --ink:#10284c;
+  --cream:var(--warm-white);
+  --sand:#e8edf5;
+  --muted:#63728b;
+  --line:#cbd6e5;
+}
+
+/* Dark architectural bands */
+header,body.scrolled header{background:var(--royal-ink);border-bottom-color:#ffffff14}
+body.scrolled header{background:rgba(247,245,239,.95);color:var(--ink);border-bottom-color:var(--line)}
+.refreshed-hero,.standards,.cta,.page-hero{background:var(--royal-ink)}
+.galleryhead{background:var(--royal-deep)}
+.contacthead{background:#1b3b6c}
+footer{background:#04162f}
+
+/* Hero tone and model halo */
+.refreshed-hero .hero-category,.hero-model-label span{color:#d8b36b!important}
+.refreshed-hero .reference-copy>p:not(.hero-category){color:#dce7f7}
+.hero-progress button{color:#91acd1}.hero-progress i{background:#496c9f}.hero-progress button.active i{background:#d8b36b}
+.hero-architecture:before{background:radial-gradient(circle,#1d5db5 0,#061a3a00 67%)}
+.hero-model{mix-blend-mode:normal;filter:drop-shadow(0 24px 23px #020d2159)}
+.hero-architecture.is-expanded .hero-model{filter:drop-shadow(0 32px 28px #020d2170)}
+
+/* Project, scale, and standards surfaces */
+.build-scale{background:#0b2f67}
+.layered-scale article,.layered-scale article:nth-child(2),.layered-scale article:nth-child(3),.layered-scale article.is-active{background:#12468d}
+.layered-scale article span{color:#dbe8fb}
+.scale-copy p:before{color:#d8b36b}
+.standards-photo{background:#061d43}
+.standards-photo i{background:#09275a;border-color:#d8b36b}
+.standards-grid h3{color:#e4bd78}
+.standards-grid p{color:#e8eef8}
+.reference-project{background:var(--warm-white)}
+.project-slider-copy>p,.packages-head p{color:#a97535!important}
+.project-type{color:#64728a}
+.project-slider h2,.packages{color:#10284c}
+.project-hover-frame figcaption,.project-pair-controls button.active{background:#0b3a7d}
+.project-pair-controls{background:#f7f5ef;border-color:#173d722e}
+.project-pair-controls button{color:#173d72}
+
+/* Light surfaces and calls to action */
+.packages{background:#f7f5ef}
+.packages-grid article{box-shadow:0 14px 35px #10284c12}
+.packages-grid article.featured{border-top-color:#c99a4a}
+.packages-grid>article>p{color:#66758d}
+.packages-grid ul,.packages-grid li{border-color:#dce4ef}
+.packages-grid li{color:#485b77}.packages-grid li:before{color:#b7832e}
+.packages-grid button{background:#0c3f88}.packages-grid button:hover{background:#1b5caf}
+.popular{background:#d8b36b;color:#10284c}
+.cta .cta-model{filter:drop-shadow(0 22px 22px #020d2180)}
+
+/* Existing green details in legacy sections */
+.reference-label{color:#174d98!important}
+.selector-image:after,.feature-image:after{background:linear-gradient(0deg,#071b3cad,transparent 60%)}
+.tile:after{background:linear-gradient(0deg,#05142ead,transparent 55%)}
+.lightbox{background:#061a3aee}
+
+/* Inline hero construction scene: a quiet, architectural layer rather than a separate panel. */
+.hero-site-motion{position:absolute;z-index:0;left:-120%;bottom:-14px;width:210%;height:272px;pointer-events:none;overflow:visible}
+.hero-site-motion .site-grid{fill:none;stroke:#8eb8ee;stroke-width:1.2;opacity:.17}
+.hero-site-motion .site-crane{transform:translateX(-300px)}
+.hero-site-motion .site-crane-mast,.hero-site-motion .site-crane-jib{fill:#d8b36b;opacity:.9}
+.hero-site-motion .site-crane-brace{fill:#af813e;opacity:.8}
+.hero-site-motion .site-crane-hook{transform-box:fill-box;transform-origin:top center;animation:hero-crane-trolley 5.4s cubic-bezier(.45,.05,.55,.95) infinite alternate}
+.hero-site-motion .site-crane-cable{stroke:#d8b36b;stroke-width:2.4;stroke-linecap:round}
+.hero-site-motion .site-crane-load{fill:#e6c27c;transform-box:fill-box;transform-origin:top center;animation:hero-load-sway 3.6s ease-in-out infinite}
+.hero-site-motion .site-pour path:first-child{fill:#a67235;opacity:.7}.hero-site-motion .site-pour path:last-child{fill:#d8b36b;opacity:.9}
+.hero-site-motion .site-truck{fill:#dce7f7;transform-box:fill-box;transform-origin:center;animation:hero-truck-drive 12s cubic-bezier(.45,.05,.55,.95) infinite}
+.hero-site-motion .site-truck>path:first-child{transform:scaleX(2);transform-box:fill-box;transform-origin:left center}
+.hero-site-motion .site-truck-cab{fill:#d8b36b;transform:translateX(112px)}.hero-site-motion .site-truck-window{fill:#174d98;transform:translateX(112px)}
+.hero-site-motion .site-drum{fill:#e7bf71;transform:translateX(-34px) scale(1.22);transform-box:fill-box;transform-origin:center}.hero-site-motion .site-drum-stripe{fill:none;stroke:#8c5c23;stroke-width:4;opacity:.68;transform:translateX(-34px) scaleX(1.14);transform-box:fill-box;transform-origin:center}
+.hero-site-motion .site-pour-stream{fill:none;stroke:#d8b36b;stroke-width:6;stroke-linecap:round;opacity:0;stroke-dasharray:5 6;animation:hero-concrete-pour 12s linear infinite}
+.hero-site-motion .site-truck>path:last-of-type{stroke:#dce7f7;stroke-width:5}.hero-site-motion .site-wheel{fill:#071b3c;transform-box:fill-box;transform-origin:center;animation:hero-wheel-roll .75s linear infinite}.hero-site-motion .site-wheel circle:last-child{fill:#d8b36b}
+.hero-site-motion .site-worker{fill:none;stroke:#e6c27c;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.95;transform-box:fill-box;transform-origin:bottom center;animation:hero-worker-shift 2.5s ease-in-out infinite}.hero-site-motion .site-worker circle{fill:#d8b36b;stroke:#f4deb0;stroke-width:3}
+.hero-site-motion.is-paused *{animation-play-state:paused!important}
+@keyframes hero-truck-drive{0%{transform:translateX(-170px)}43%{transform:translateX(505px)}64%{transform:translateX(505px)}100%{transform:translateX(930px)}}
+@keyframes hero-wheel-roll{to{transform:rotate(360deg)}}
+@keyframes hero-load-sway{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(7px)}}
+@keyframes hero-crane-trolley{from{transform:translateX(-88px)}to{transform:translateX(0)}}
+@keyframes hero-concrete-pour{0%,42%,65%,100%{opacity:0}47%,61%{opacity:1;stroke-dashoffset:-44px}}
+@keyframes hero-worker-shift{0%,100%{transform:translateX(-2px)}50%{transform:translateX(4px)}}
+
+@media(max-width:760px){
+  .hero-media:after{background:linear-gradient(0deg,#061a3a 2%,transparent 60%)}
+  .layered-scale article h3{background:#08275ab8}
+  .hero-site-motion{height:188px;left:-115%;width:210%;opacity:.82}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .hero-site-motion *{animation-play-state:paused!important}
+}
+
+/* The homepage scene occupies the open blue band at the foot of the first viewport. */
+.hero-site-motion{display:none!important}
+@media(min-width:901px){.refreshed-hero{height:calc(100svh - 76px);min-height:0}}
+.refreshed-hero{position:relative}
+.home-motion-lane{position:absolute;z-index:1;left:0;right:0;bottom:0;height:190px;margin:0;background:var(--royal-ink);overflow:hidden;pointer-events:none}
+.refreshed-hero .reference-copy,.refreshed-hero .hero-architecture{position:relative;z-index:2}
+@media(min-width:901px){
+  .refreshed-hero .hero-model{transform:translateY(108px) scale(.95)}
+  .refreshed-hero .hero-architecture.is-expanded .hero-model{transform:translateY(108px) scale(1.1)}
+}
+.construction-scene{height:100%;width:100%;overflow:hidden;position:relative;contain:layout paint;}
+.construction-scene-art{display:block;width:100%;height:100%;overflow:visible}
+.construction-scene .scene-ground{stroke:#7192c1;stroke-width:1.4;opacity:.4}
+.construction-scene .scene-ground-dash{stroke:#8aa8d1;stroke-width:1;stroke-dasharray:2 12;opacity:.25}
+.construction-scene .crane-fixed{fill:none;stroke:#dfb95f;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:url(#sceneShadow)}
+.construction-scene .crane-mast,.construction-scene .crane-jib,.construction-scene .crane-counter-jib,.construction-scene .crane-base,.construction-scene .crane-base-foot{fill:#d9ae52;stroke:#f4d994;stroke-width:1.2}
+.construction-scene .crane-mast-core{fill:#173d72;stroke:#f2d58f;stroke-width:1}
+.construction-scene .crane-truss,.construction-scene .crane-counter-truss{stroke:#f5d68e;stroke-width:1.7;opacity:.95}
+.construction-scene .crane-cab{fill:#123261;stroke:#f0d28a;stroke-width:2}
+.construction-scene .crane-cab-window{fill:#9fc1e5;stroke:#f7e9c6;stroke-width:1}
+.construction-scene .crane-hook-cable{stroke:#e4c36f;stroke-width:2.3}
+.construction-scene .crane-hook{fill:none;stroke:#f5d995;stroke-width:2.5;stroke-linecap:round}
+.construction-scene .crane-trolley{fill:#d9ae52;stroke:#f6dfa4;stroke-width:1.4;transform-box:fill-box;transform-origin:center;animation:site-trolley-traverse 5.8s ease-in-out infinite alternate}
+.construction-scene .foundation-shadow{fill:#030e20;opacity:.45}
+.construction-scene .foundation-pad{fill:#a8b7ca;stroke:#e5edf7;stroke-width:1.2}
+.construction-scene .foundation-side{fill:#657b98;stroke:#b8c9dd;stroke-width:1}
+.construction-scene .foundation-grid{fill:none;stroke:#24466f;stroke-width:1.1;opacity:.9}
+.construction-scene .foundation-rebar,.construction-scene .foundation-ties{fill:none;stroke:#bf8750;stroke-width:2;stroke-linecap:round}
+.construction-scene .foundation-concrete{fill:#b8c8db;stroke:#d9e3f0;stroke-width:.7}
+.construction-scene .scene-engineer{filter:url(#sceneShadow)}
+.construction-scene .engineer-shadow{fill:#030e20;opacity:.42}
+.construction-scene .engineer-leg,.construction-scene .engineer-arm{fill:#e1b37c;stroke:#f1cf9f;stroke-width:1.2;stroke-linejoin:round}
+.construction-scene .engineer-boot{fill:#10264b;stroke:#8fa6c5;stroke-width:1}
+.construction-scene .engineer-body{fill:#174d98;stroke:#a8c5e5;stroke-width:1.1}
+.construction-scene .engineer-vest{fill:#efa93c;stroke:#ffdb8a;stroke-width:1}
+.construction-scene .engineer-reflective{fill:none;stroke:#fff2c8;stroke-width:2.2}
+.construction-scene .engineer-hand,.construction-scene .engineer-ear{fill:#e1b37c;stroke:#f1cf9f;stroke-width:1}
+.construction-scene .engineer-neck,.construction-scene .engineer-face{fill:#c58f61}
+.construction-scene .engineer-hair{fill:#342c2a}
+.construction-scene .engineer-helmet{fill:#e6ae3d;stroke:#ffe09a;stroke-width:1.3}
+.construction-scene .engineer-helmet-rim{stroke:#fff0c0;stroke-width:2}
+.construction-scene .engineer-tablet{fill:#123261;stroke:#9ab8dc;stroke-width:1.3}
+.construction-scene .scene-truck{filter:url(#sceneShadow);fill:url(#truckPaint);transform-box:fill-box;transform-origin:center;animation:site-truck-route 13s cubic-bezier(.42,0,.58,1) infinite}
+.construction-scene .truck-shadow{fill:#030e20;opacity:.44}
+.construction-scene .truck-frame{fill:#233d60;stroke:#aac0dc;stroke-width:1}
+.construction-scene .truck-chassis-detail{fill:none;stroke:#8198b8;stroke-width:2}
+.construction-scene .truck-body{fill:url(#truckPaint);stroke:#fff;stroke-width:1.5}
+.construction-scene .truck-cab{fill:#d8b15d;stroke:#f4d991;stroke-width:1.5}
+.construction-scene .truck-glass{fill:#78a8d7;stroke:#dceaff;stroke-width:1.2}
+.construction-scene .truck-door{fill:#bd8c3f;stroke:#edcd82;stroke-width:1}
+.construction-scene .truck-mirror{fill:#e7c16c;stroke:#fff1c7;stroke-width:1}
+.construction-scene .truck-headlamp{fill:#fff1c5}
+.construction-scene .truck-drum-shadow{fill:#8f5e21;opacity:.35}
+.construction-scene .truck-drum{fill:url(#drumMetal);stroke:#ffdfa0;stroke-width:2}
+.construction-scene .truck-drum-rim,.construction-scene .truck-drum-rib{fill:none;stroke:#f9dda0;stroke-width:3;opacity:.9}
+.construction-scene .truck-drum-rib{stroke:#945f23;stroke-width:2;opacity:.75}
+.construction-scene .truck-drum-hub{fill:#926127;stroke:#f5d994;stroke-width:1.4}
+.construction-scene .truck-hopper,.construction-scene .truck-chute{fill:#a8752b;stroke:#f0cc7c;stroke-width:1.7;stroke-linejoin:round}
+.construction-scene .truck-pour{fill:none;stroke:#d7c8a6;stroke-width:4;stroke-linecap:round;stroke-dasharray:3 4;opacity:0;animation:site-pour-stream 13s linear infinite}
+.construction-scene .truck-wheel{fill:#10213d;stroke:#96a9c2;stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:site-wheel-turn .65s linear infinite}
+.construction-scene .truck-wheel circle:nth-child(2){fill:#d9ae52;stroke:#fff0be;stroke-width:1}
+.construction-scene .truck-wheel path{fill:none;stroke:#e5d4a3;stroke-width:1}
+.construction-scene .truck-particles{fill:#e5c679;opacity:0;animation:site-pour-particles 13s linear infinite}
+.construction-scene.is-paused *{animation-play-state:paused!important}
+@keyframes site-truck-route{0%{transform:translateX(-28%)}38%{transform:translateX(53%)}57%{transform:translateX(53%)}100%{transform:translateX(128%)}}
+@keyframes site-wheel-turn{to{transform:rotate(360deg)}}
+@keyframes site-trolley-traverse{from{transform:translateX(-240px)}to{transform:translateX(0)}}
+@keyframes site-pour-stream{0%,42%,63%,100%{opacity:0}47%,60%{opacity:.95;stroke-dashoffset:-22}}
+@keyframes site-pour-particles{0%,44%,63%,100%{opacity:0;transform:translateY(0)}48%,58%{opacity:1;transform:translateY(3px)}}
+@media(max-width:900px){
+  .home-motion-lane{height:145px}
+  .construction-scene-art{width:145%;margin-left:-22.5%}
+}
+@media(prefers-reduced-motion:reduce){.construction-scene *{animation-play-state:paused!important}}
+
+/* Supplied construction animation pack: two transparent SVGs share the homepage's open blue band. */
+.home-motion-lane{height:190px;background:transparent;border-top:0;overflow:hidden}
+.home-motion-lane::before{content:"";position:absolute;z-index:2;left:0;right:0;bottom:12px;border-top:2px dashed #d8b36b;opacity:.72;pointer-events:none}
+.home-motion-lane::after{content:"";position:absolute;z-index:2;left:0;right:0;bottom:38px;border-top:2px solid #7192c1;opacity:.72;pointer-events:none}
+.construction-scene{height:100%;width:100%;display:flex;align-items:flex-end;justify-content:space-between;gap:0;padding:0;overflow:hidden}
+.construction-asset{display:flex;align-items:flex-end;height:100%;min-width:0}
+.construction-asset picture{display:block;width:100%;height:100%}
+.construction-asset img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+.construction-asset img{filter:brightness(1.18) saturate(1.12) contrast(1.06)}
+.construction-asset-crane{width:min(52%,760px);height:100%;padding-top:8px}
+.construction-asset-mixer{width:min(47%,690px);height:72%;padding-bottom:12px}
+@media(min-width:901px){
+  .construction-asset-crane{height:80%;padding-top:0}
+  .refreshed-hero .hero-progress{transform:translateY(-52px)}
+}
+@media(max-width:900px){
+  .refreshed-hero{padding-bottom:190px}
+  .home-motion-lane{height:146px}
+  .construction-scene{gap:0;padding:0}
+  .construction-asset-crane{width:56%;padding-top:12px}
+  .construction-asset-mixer{width:44%;height:68%;padding-bottom:6px}
+}
+
+/* Reverted: keep the original house-only hero while the construction animation is paused. */
+.home-motion-lane{display:none!important}
+.hero-site-motion{display:none!important}
+.refreshed-hero .hero-model{transform:scale(.95)!important}
+.refreshed-hero .hero-architecture.is-expanded .hero-model{transform:scale(1.1)!important}
+.refreshed-hero .hero-progress{transform:none!important}
+@media(max-width:900px){.refreshed-hero{padding-bottom:35px}}
+
+/* The header is fixed over the hero, so the hero itself owns the full viewport.
+   This keeps the next section below the fold instead of peeking into screen one. */
+@media(min-width:901px){.refreshed-hero{height:100svh;min-height:0}}
+
+/* Focused What We Build page: one concise introduction, one category view, one CTA. */
+.build-page-hero{min-height:clamp(520px,72svh,720px);padding:150px max(7%,calc((100vw - 1400px)/2)) 76px;background:#061a3a;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) 280px;align-items:end;gap:80px}
+.build-page-hero>div:first-child{max-width:670px}
+.build-page-hero .overline{color:#d8b36b;margin-bottom:24px}
+.build-page-hero h1{margin:0 0 24px;font:500 clamp(52px,6vw,88px)/.94 var(--sans);letter-spacing:-.075em}
+.build-page-hero h1 em{font-style:normal;color:#b9d1f6}
+.build-page-hero p:not(.overline){max-width:470px;margin:0;color:#dce7f7;font-size:17px;line-height:1.6}
+.build-page-hero .textlink{color:#fff;margin-top:30px}
+.build-page-proof{display:grid;grid-template-columns:42px 1fr;gap:17px 15px;border-top:1px solid #ffffff35;padding-top:16px;padding-bottom:5px}
+.build-page-proof span{color:#d8b36b;font:500 12px 'DM Mono',monospace}.build-page-proof b{font-size:13px;font-weight:500;color:#dce7f7}
+.build-page-hero+.build-scale{min-height:0}
+@media(min-width:761px){.build-page-hero{min-height:100svh}}
+@media(max-width:760px){.build-page-hero{min-height:560px;padding:125px 20px 48px;display:block}.build-page-hero h1{font-size:52px}.build-page-hero p:not(.overline){font-size:15px}.build-page-proof{margin-top:58px;max-width:290px}.build-page-hero+.build-scale{height:auto;min-height:0;padding:62px 20px 72px}.build-page-hero+.build-scale .scale-heading{margin-bottom:28px}.build-page-hero+.build-scale .layered-scale{grid-template-rows:repeat(3,minmax(0,1fr));gap:12px}.build-page-hero+.build-scale .layered-scale article{height:210px}.build-page-hero+.build-scale .scale-copy p{display:none}.build-page-hero+.build-scale .scale-copy h3{padding:12px;font-size:13px!important}}

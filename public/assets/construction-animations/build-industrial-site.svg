@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ind-root" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="ind-title ind-desc">
+<title id="ind-title">Industrial site at work</title>
+<desc id="ind-desc">A factory with a steaming stack, a conveyor carrying boxes, a gantry crane and a forklift moving a pallet.</desc>
+<style>
+/* Colours: edit these to restyle the whole animation */
+.ind-root {
+  --line: #EAF2FF; --amber: #FFC233; --orange: #FF8A3D; --coral: #FF5D73;
+  --mint: #2EE6C5; --lime: #C6F432; --sky: #6FD3FF; --steel: #9FB4D9; --dark: #0E1A3A;
+}
+
+.ind-steam { transform-box: fill-box; transform-origin: center; opacity: 0; animation: ind-steam 4s ease-out infinite; }
+@keyframes ind-steam { 0% { opacity: .75; transform: translate(0,0) scale(.5); } 100% { opacity: 0; transform: translate(26px,-90px) scale(2.2); } }
+.ind-box { animation: ind-conv 4.5s linear infinite; }
+@keyframes ind-conv { 0% { transform: translateX(0); opacity: 0; } 6% { opacity: 1; } 92% { opacity: 1; } 100% { transform: translateX(196px); opacity: 0; } }
+.ind-roller { transform-box: fill-box; transform-origin: center; animation: ind-roll .8s linear infinite; }
+@keyframes ind-roll { to { transform: rotate(360deg); } }
+.ind-fork { animation: ind-fork 8.0s ease-in-out infinite; }
+@keyframes ind-fork { 0%, 8% { transform: translateX(0); } 46%, 58% { transform: translateX(118px); } 96%, 100% { transform: translateX(0); } }
+.ind-lift { animation: ind-lift 8.0s ease-in-out infinite; }
+@keyframes ind-lift { 0%, 2% { transform: translateY(0); } 8%, 46% { transform: translateY(-16px); } 52%, 58% { transform: translateY(0); } 64%, 100% { transform: translateY(0); } }
+.ind-pallet { animation: ind-pallet 8.0s ease-in-out infinite; }
+@keyframes ind-pallet { 0%, 52% { opacity: 1; } 53%, 98% { opacity: 0; } 99%, 100% { opacity: 1; } }
+.ind-fwheel { transform-box: fill-box; transform-origin: center; animation: ind-fwheel 8.0s ease-in-out infinite; }
+@keyframes ind-fwheel { 0%, 8% { transform: rotate(0); } 46%, 58% { transform: rotate(540deg); } 96%, 100% { transform: rotate(0); } }
+.ind-beacon { animation: ind-beacon .6s steps(1) infinite; }
+@keyframes ind-beacon { 50% { fill: var(--coral); } }
+.ind-gantry { animation: ind-gantry 7s ease-in-out infinite alternate; }
+@keyframes ind-gantry { to { transform: translateX(-120px); } }
+.ind-blink { animation: ind-blink 2s steps(1) infinite; }
+@keyframes ind-blink { 50% { opacity: .3; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ind-root * { animation: none !important; }
+}
+</style>
+<rect x="0" y="316" width="480" height="44" fill="#fff" opacity=".06"/><path d="M0 316 H480" stroke="var(--line)" stroke-opacity=".45" stroke-width="2"/><g>
+    <rect x="30" y="196" width="240" height="120" fill="var(--sky)" fill-opacity=".12" stroke="var(--line)" stroke-width="2.5"/>
+    <path d="M30 196 L78 152 L78 196 L126 152 L126 196 L174 152 L174 196 L222 152 L222 196 L270 152 L270 196 Z" fill="var(--steel)" stroke="var(--line)" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="72" y="156" width="6" height="38" fill="var(--sky)" opacity=".8"/><rect x="120" y="156" width="6" height="38" fill="var(--sky)" opacity=".8"/><rect x="168" y="156" width="6" height="38" fill="var(--sky)" opacity=".8"/><rect x="216" y="156" width="6" height="38" fill="var(--sky)" opacity=".8"/><rect x="264" y="156" width="6" height="38" fill="var(--sky)" opacity=".8"/>
+    <path d="M30 230 H270" stroke="var(--line)" stroke-opacity=".4" stroke-width="1.5"/>
+    <rect x="160" y="246" width="78" height="70" fill="var(--dark)" fill-opacity=".35" stroke="var(--line)" stroke-width="2"/>
+    <path d="M160 254 H238 M160 262 H238 M160 270 H238 M160 278 H238 M160 286 H238 M160 294 H238 M160 302 H238 M160 310 H238" stroke="var(--line)" stroke-opacity=".35" stroke-width="1.5"/>
+    <g><rect class="ind-blink" x="46" y="212" width="16" height="10" rx="1" fill="var(--amber)" style="animation-delay:0s"/><rect class="ind-blink" x="74" y="212" width="16" height="10" rx="1" fill="var(--amber)" style="animation-delay:0.7s"/><rect class="ind-blink" x="102" y="212" width="16" height="10" rx="1" fill="var(--amber)" style="animation-delay:1.3s"/><rect class="ind-blink" x="190" y="212" width="16" height="10" rx="1" fill="var(--amber)" style="animation-delay:0.4s"/><rect class="ind-blink" x="218" y="212" width="16" height="10" rx="1" fill="var(--amber)" style="animation-delay:1.6s"/></g>
+  </g><g>
+    <rect x="292" y="96" width="26" height="220" fill="var(--line)"/>
+    <rect x="292" y="112" width="26" height="9" fill="var(--coral)"/><rect x="292" y="136" width="26" height="9" fill="var(--coral)"/>
+    <rect x="288" y="90" width="34" height="8" rx="2" fill="var(--steel)"/>
+    <circle class="ind-steam" cx="305" cy="80" r="10" fill="#fff" style="animation-delay:0s"/><circle class="ind-steam" cx="305" cy="80" r="10" fill="#fff" style="animation-delay:1s"/><circle class="ind-steam" cx="305" cy="80" r="10" fill="#fff" style="animation-delay:2s"/><circle class="ind-steam" cx="305" cy="80" r="10" fill="#fff" style="animation-delay:3s"/>
+  </g><g opacity=".9">
+    <path d="M330 316 V120 M470 316 V120 M326 120 H474 M326 128 H474" stroke="var(--amber)" stroke-width="4"/>
+    <path d="M330 160 L470 128 M330 128 L470 160" stroke="var(--amber)" stroke-width="1.5" opacity=".6"/>
+    <g class="ind-gantry"><rect x="430" y="128" width="20" height="10" fill="var(--line)"/><path d="M440 138 V178" stroke="var(--line)" stroke-width="1.5"/><rect x="424" y="178" width="32" height="20" rx="2" fill="var(--mint)"/></g>
+  </g><g>
+    <path d="M244 286 H462" stroke="var(--line)" stroke-width="10" stroke-linecap="round" opacity=".25"/>
+    <circle class="ind-roller" cx="246" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="262" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="278" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="294" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="310" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="326" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="342" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="358" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="374" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="390" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="406" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="422" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="438" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/><circle class="ind-roller" cx="454" cy="286" r="4" fill="var(--steel)" stroke="var(--line)" stroke-width="1"/>
+    <path d="M254 290 V316 M450 290 V316 M352 290 V316" stroke="var(--steel)" stroke-width="4"/>
+    <rect class="ind-box" x="244" y="264" width="24" height="18" rx="2" fill="#FFC233" style="animation-delay:0s"/><rect class="ind-box" x="244" y="264" width="24" height="18" rx="2" fill="#FF8A3D" style="animation-delay:-1.5s"/><rect class="ind-box" x="244" y="264" width="24" height="18" rx="2" fill="#B9A7FF" style="animation-delay:-3s"/>
+  </g><g transform="translate(40 0)"><g class="ind-fork">
+    <path d="M56 298 V224 M64 298 V224" stroke="var(--steel)" stroke-width="4"/>
+    <g class="ind-lift"><path d="M60 296 H96" stroke="var(--line)" stroke-width="4"/>
+      <g class="ind-pallet"><rect x="64" y="286" width="34" height="8" fill="#C9A06A"/><rect x="66" y="260" width="30" height="26" rx="2" fill="var(--mint)"/><path d="M66 273 H96" stroke="#fff" stroke-opacity=".5" stroke-width="2"/></g></g>
+    <path d="M0 298 V270 H34 L52 270 V298 Z" fill="var(--amber)"/>
+    <path d="M6 270 V232 H40 L52 270" stroke="var(--line)" stroke-width="3" fill="none"/>
+    <rect class="ind-beacon" x="16" y="224" width="10" height="8" rx="3" fill="var(--orange)"/>
+    <circle cx="24" cy="258" r="8" fill="#8D5524"/><path d="M14 256 a10 9 0 0 1 20 0 z" fill="var(--amber)"/>
+    <rect x="16" y="266" width="16" height="10" rx="3" fill="var(--orange)"/>
+    <g class="ind-fwheel"><circle cx="14" cy="306" r="10" fill="var(--dark)" stroke="var(--line)" stroke-width="2.0"/><circle cx="14" cy="306" r="3.8" fill="var(--steel)"/><path d="M14 298.5 V313.5 M6.5 306 H21.5" stroke="var(--line)" stroke-width="2"/></g><g class="ind-fwheel"><circle cx="44" cy="306" r="10" fill="var(--dark)" stroke="var(--line)" stroke-width="2.0"/><circle cx="44" cy="306" r="3.8" fill="var(--steel)"/><path d="M44 298.5 V313.5 M36.5 306 H51.5" stroke="var(--line)" stroke-width="2"/></g>
+  </g></g>
+</svg>

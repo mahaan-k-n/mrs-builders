@@ -1,0 +1,73 @@
+/* Screen-fit layer (imported last).
+   Rule of thumb on laptop/desktop: the first section of a page is exactly one screen, and every other main
+   section fits inside one screen below the fixed header (100svh - 76px), so nothing is cut off at the bottom
+   and nothing needs "a little extra scroll". Phones (<=760px) keep the natural flow. */
+:root{--hdr:76px;--screen:calc(100svh - var(--hdr))}
+@media(max-width:760px){:root{--hdr:62px}}
+
+/* stray wide images never cause sideways scroll */
+main{overflow-x:clip}
+.standards,.standards-photo{overflow-x:clip}
+
+@media(min-width:761px){
+  /* ---------- Home ---------- */
+  .reference-intro.refreshed-hero.has-site-strip{min-height:calc(400px + var(--strip-h))}
+
+  .build-scale{height:var(--screen);min-height:540px;padding:clamp(24px,4.5vh,56px) 7% clamp(24px,4vh,48px)}
+  .build-scale .scale-heading{margin-bottom:clamp(16px,3vh,28px)}
+  .build-scale .scale-heading h2{font-size:clamp(28px,min(3vw,5.4vh),46px)}
+  .layered-scale article:nth-child(even){transform:none}
+  .layered-scale article:nth-child(even).is-active{transform:translateY(-6px)}
+
+  .standards{padding:clamp(32px,6vh,72px) 8%;align-items:center;gap:clamp(40px,5vw,84px)}
+  .standards-photo{height:min(570px,calc(var(--screen) - 2 * clamp(32px,6vh,72px)));margin:0}
+  .standards-live{margin-bottom:clamp(18px,3.5vh,44px);padding-block:clamp(10px,1.6vh,18px)}
+  .standards-live .site-animation{max-width:min(100%,40vh);justify-self:center}
+  .standards-live figcaption b{font-size:clamp(18px,min(1.9vw,3.2vh),28px)}
+  .standards .standards-main .standards-grid{gap:clamp(16px,3.4vh,44px) 40px}
+  .standards .standards-main .standards-grid p{line-height:1.5}
+
+  .packages{padding:clamp(36px,6.5vh,96px) max(7%,calc((100vw - 1450px)/2))}
+  .packages-head{margin-bottom:clamp(16px,3.4vh,48px)}
+  .packages-head p{margin-bottom:12px}
+  .packages-head h2{font-size:clamp(30px,min(3.6vw,6.2vh),56px)}
+  .packages-grid article{min-height:0;padding:clamp(20px,3.2vh,36px) 24px 24px}
+  .packages-grid h3{margin-bottom:clamp(10px,2vh,24px)}
+  .packages-grid>article>p{min-height:0;margin-bottom:clamp(12px,2.2vh,22px)}
+  .packages-grid li{padding:clamp(8px,1.5vh,14px) 0 clamp(8px,1.5vh,14px) 22px}
+  .packages-grid button{margin-top:clamp(16px,2.6vh,28px)}
+
+  /* ---------- About ---------- */
+  .about-story{padding:clamp(40px,7vh,110px) max(7%,calc((100vw - 1250px)/2))}
+  .about-story-intro{margin-bottom:clamp(20px,3.5vh,48px)}
+  .about-story-intro h2{font-size:clamp(34px,min(4vw,6.4vh),64px)}
+  .about-story-card{min-height:0;height:clamp(300px,calc(var(--screen) - 2 * clamp(40px,7vh,110px) - 190px),510px)}
+  .about-story-body{align-self:center}
+  .about-story-body p{font-size:clamp(15px,min(1.2vw,2.2vh),17px)}
+  .about-principles{padding:clamp(48px,8vh,130px) max(7%,calc((100vw - 1250px)/2))}
+  .about-principles-list article{padding-block:clamp(18px,3vh,29px)}
+
+  /* ---------- Gallery: heading + project spotlight share the first screen ---------- */
+  .gallery{padding:clamp(28px,5vh,72px) 0 clamp(32px,6vh,90px)}
+  .gallery .masonry{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;columns:auto}
+  .gallery .tile,.gallery .tile:nth-child(2),.gallery .tile:nth-child(3){height:clamp(300px,calc(var(--screen) - 2 * clamp(28px,5vh,72px) - 110px),560px);min-height:0;width:auto;margin:0;break-inside:auto}
+}
+@media(min-width:761px) and (max-width:1000px){
+  .gallery .masonry{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery .tile,.gallery .tile:nth-child(2),.gallery .tile:nth-child(3){height:clamp(260px,40vh,420px)}
+}
+
+@media(min-width:1001px){
+  .gallery-screen{height:100svh;min-height:600px;display:flex;flex-direction:column}
+  .gallery-screen .page-hero{flex:none;min-height:0;padding:calc(var(--hdr) + clamp(20px,4vh,44px)) max(40px,calc((100% - 1180px)/2)) clamp(20px,3.5vh,40px)}
+  .gallery-screen .page-hero h1{font-size:clamp(36px,min(4.4vw,7vh),72px);margin-bottom:10px}
+  .gallery-screen .page-hero p:last-child{margin:0}
+  .gallery-screen .project-slider{flex:1;min-height:0;padding-block:clamp(20px,4vh,48px)}
+  .gallery-screen .project-hover-frame{height:100%;max-height:560px}
+}
+
+/* 8 menu items: switch to the menu button before the links start wrapping */
+@media(max-width:1180px){
+  header nav{display:none!important}
+  header .menu{display:block!important;color:inherit}
+}
