@@ -7,32 +7,32 @@ export const plannerBrief = {current: null};
 
 /* Timelines marked * are indicative placeholders. Confirm them with the MRS team before launch. */
 const CATEGORIES = [
-  {key: 'residential', name: 'Residential', bg: '#224588', img: '/assets/residential-model.png', alt: 'Modern two-storey home with timber and glass facade',
+  {key: 'residential', name: 'Residential', bg: '#224588', img: '/assets/residential-model.webp', alt: 'Modern two-storey home with timber and glass facade',
     loop: 'build-home-structure', loopAlt: 'A house frame, roof and walls going up',
     title: 'Homes, shaped around how you live.', tag: 'Independent houses and villas on your plot, designed with you room by room.',
     facts: [['Best for', 'Independent homes, villas'], ['Typical timeline*', '10–14 months'], ['Includes', 'Design to handover']],
     plan: 'Residential', cta: 'Plan my home'},
-  {key: 'commercial', name: 'Commercial', bg: '#224588', img: '/assets/commercial-model.png', alt: 'Three-storey commercial building with glass and timber fins',
+  {key: 'commercial', name: 'Commercial', bg: '#224588', img: '/assets/commercial-model.webp', alt: 'Three-storey commercial building with glass and timber fins',
     loop: 'build-commercial-facade', loopAlt: 'Glass facade panels being fitted to a tower',
     title: 'Workplaces that work as hard as you do.', tag: 'Offices, showrooms and mixed-use buildings planned around footfall, light and daily operations.',
     facts: [['Best for', 'Offices, retail, mixed-use'], ['Typical timeline*', '12–18 months'], ['Includes', 'Approvals to fit-out']],
     plan: 'Commercial', cta: 'Plan my building'},
-  {key: 'prefab', name: 'Pre-fab & Modular', bg: '#1b2625', boxed: true, img: '/assets/prefab-model-v2.png', alt: 'Modular prefabricated building with steel frame and timber panels',
+  {key: 'prefab', name: 'Pre-fab & Modular', bg: '#1b2625', boxed: true, img: '/assets/prefab-model-v2.webp', alt: 'Modular prefabricated building with steel frame and timber panels',
     loop: 'build-prefab-install', loopAlt: 'A crane lowering a factory-made module into place',
     title: 'Built off-site. Ready sooner.', tag: 'Factory-made modules installed on your site with less disruption and a shorter build.',
     facts: [['Best for', 'Studios, site offices, retreats'], ['Typical timeline*', '3–5 months'], ['Includes', 'Foundation to install']],
     plan: 'Pre-fab', cta: 'Plan a modular build'},
-  {key: 'industrial', name: 'Industrial', bg: '#0b0c0f', boxed: true, img: '/assets/industrial-model-v2.png', alt: 'Industrial warehouse with solar roof and loading bays',
+  {key: 'industrial', name: 'Industrial', bg: '#0b0c0f', boxed: true, img: '/assets/industrial-model-v2.webp', alt: 'Industrial warehouse with solar roof and loading bays',
     loop: 'build-industrial-site', loopAlt: 'Gantry crane, conveyor and forklift at work in a facility',
     title: 'Facilities built to your process.', tag: 'Warehouses, workshops and plants with the spans, loading and services your operation needs.',
     facts: [['Best for', 'Warehouses, workshops'], ['Typical timeline*', '8–12 months'], ['Includes', 'Steel, MEP, yard works']],
     plan: 'Industrial', cta: 'Plan a facility'},
-  {key: 'layout', name: 'Layout Development', bg: '#163273', img: '/assets/layout-development-model.png', alt: 'Plotted layout with roads, parks and plots',
+  {key: 'layout', name: 'Layout Development', bg: '#163273', img: '/assets/layout-development-model.webp', alt: 'Plotted layout with roads, parks and plots',
     sitePlan: true,
     title: 'Communities with a clear sense of place.', tag: 'Plotted layouts and gated communities: roads, drainage, parks and plots planned as one whole.',
     facts: [['Best for', 'Landowners, developers'], ['Timeline*', 'Phase-wise'], ['Includes', 'Planning to infrastructure']],
     plan: 'Layout', cta: 'Discuss a layout'},
-  {key: 'farmhouse', name: 'Farmhouses', bg: '#224588', img: '/assets/farmhouse-model.png', alt: 'Single-storey farmhouse with a terracotta roof',
+  {key: 'farmhouse', name: 'Farmhouses', bg: '#224588', img: '/assets/farmhouse-model.webp', alt: 'Single-storey farmhouse with a terracotta roof',
     title: 'Room to breathe, built to last.', tag: 'Weekend homes and country retreats that sit naturally in the landscape.',
     facts: [['Best for', 'Farm plots, retreats'], ['Typical timeline*', '8–12 months'], ['Includes', 'Design, build, landscape']],
     plan: 'Farmhouse', cta: 'Plan my farmhouse'},
@@ -47,9 +47,9 @@ const STEPS = [
 ];
 
 const FEED = [
-  ['/assets/residential-photo.png', 'Ground-floor slab cast', 'MON · 6:40 PM'],
-  ['/assets/commercial-photo.png', 'First-floor columns up, checked', 'THU · 5:15 PM'],
-  ['/assets/prefab-photo.png', 'Windows on site for fitting', 'SAT · 11:02 AM'],
+  ['/assets/residential-photo.webp', 'Ground-floor slab cast', 'MON · 6:40 PM'],
+  ['/assets/commercial-photo.webp', 'First-floor columns up, checked', 'THU · 5:15 PM'],
+  ['/assets/prefab-photo.webp', 'Windows on site for fitting', 'SAT · 11:02 AM'],
 ];
 
 const WORDS = {

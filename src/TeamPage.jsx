@@ -3,7 +3,7 @@ import './team-page.css';
 
 const GROUPS = [
   ['Leadership', [
-    ['MR', 'Mohith R Siddesh', 'Founder & Chief Executive Officer', '/assets/mohith-r-siddesh.png'],
+    ['MR', 'Mohith R Siddesh', 'Founder & Chief Executive Officer', '/assets/mohith-r-siddesh-2026.webp'],
     ['RC', 'Ruchitha CM', 'Co-Founder & Director, Administration & Operations'],
     ['S', 'Sharada', 'Co-Founder & Director']]],
   ['Design & Engineering', [
@@ -11,7 +11,7 @@ const GROUPS = [
     ['SA', 'Shreyas A', 'Structural Design Consultant'],
     ['KR', 'Kushan K R', 'Project Execution Consultant']]],
   ['Technology & Business', [
-    ['MK', 'Mahaan K N', 'Technology & Digital Innovation Consultant', '/assets/mahaan-kn.png'],
+    ['MK', 'Mahaan K N', 'Technology & Digital Innovation Consultant', '/assets/mahaan-kn-2026.webp'],
     ['VM', 'Vivek M', 'Marketing & Business Development Consultant']]],
 ];
 const PEOPLE = GROUPS.flatMap(([group, people]) => people.map(p => [group, ...p]));

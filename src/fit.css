@@ -71,3 +71,10 @@ main{overflow-x:clip}
   header nav{display:none!important}
   header .menu{display:block!important;color:inherit}
 }
+
+/* 404 page */
+.not-found{min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:calc(var(--hdr) + 40px) max(7%,calc((100vw - 1200px)/2)) 60px;background:#061a3a;color:#fff}
+.not-found p{margin:0;color:#d8b36b;font:500 14px 'DM Mono',monospace;letter-spacing:.1em}
+.not-found h1{margin:0;color:#fff;font:500 clamp(36px,5vw,64px)/1 var(--sans);letter-spacing:-.05em}
+.not-found span{color:#dce7f7;font-size:17px}
+.not-found a{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin-top:10px;padding:12px 20px;border-radius:999px;background:#D9A84E;color:#071027;font-weight:700;text-decoration:none}

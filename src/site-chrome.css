@@ -15,7 +15,7 @@ footer.site-footer{display:block;padding:0;background:#04162f;color:#fff}
   color:#fff;text-decoration:none;transition:background-color .25s,border-color .25s,transform .25s}
 .cf-ways a:hover{background:rgba(255,255,255,.1);border-color:rgba(242,197,107,.45);transform:translateY(-2px)}
 .cf-ways small{display:block;margin-bottom:3px;color:#a9b8da;font:500 11px 'DM Mono',monospace;letter-spacing:.06em}
-.cf-ways b{display:block;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.cf-ways b{display:block;font-size:15px;line-height:1.35;overflow-wrap:break-word}
 .cf-ic{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(159,193,255,.16);color:#cfe0ff}
 .cf-ic.is-wa,.dock-ic.is-wa{background:rgba(46,230,197,.16);color:#2EE6C5}
 .cf-base{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px;padding:26px max(7%,calc((100vw - 1450px)/2));border-top:1px solid rgba(255,255,255,.08)}
@@ -43,3 +43,11 @@ footer.site-footer{display:block;padding:0;background:#04162f;color:#fff}
 .dock-menu p{display:flex;align-items:center;gap:6px;margin:6px 10px 4px;color:#a9b8da;font-size:12px}
 @media(max-width:600px){.dock{right:14px;bottom:14px}.dock-toggle span{display:none}.dock-toggle{width:54px;padding:0;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.dock-menu{animation:none}}
+
+/* Social links */
+.social{display:flex;gap:10px}
+.social a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.22);color:#fff;background:rgba(255,255,255,.06);
+  transition:background-color .25s,border-color .25s,transform .25s}
+.social a:hover{background:rgba(217,168,78,.2);border-color:#D9A84E;transform:translateY(-2px)}
+.social.is-small a{width:34px;height:34px}
+.cf-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}

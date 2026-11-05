@@ -34,15 +34,15 @@ const IDEAS = [
 const CATS = ['All', 'Energy', 'Water', 'Comfort', 'Materials', 'Landscape'];
 
 const PROJECTS = [
-  {name: 'Net-zero-ready home', img: '/assets/residential-model.png', tag: 'Residential',
+  {name: 'Net-zero-ready home', img: '/assets/residential-model.webp', tag: 'Residential',
     points: ['Solar sized to the family\'s bill', 'Rainwater to sump and recharge pit', 'Shaded west wall, cross-ventilated rooms']},
-  {name: 'Eco farmhouse', img: '/assets/farmhouse-model.png', tag: 'Farmhouse',
+  {name: 'Eco farmhouse', img: '/assets/farmhouse-model.webp', tag: 'Farmhouse',
     points: ['Stabilised earth or stone walls', 'Solar pump and rain-fed pond', 'Native landscape that needs little water']},
-  {name: 'Green workplace', img: '/assets/commercial-model.png', tag: 'Commercial',
+  {name: 'Green workplace', img: '/assets/commercial-model.webp', tag: 'Commercial',
     points: ['Daylit floors with shaded glass', 'Rooftop or car-park solar', 'Designed with a green rating in mind, if you want one']},
-  {name: 'Sustainable layout', img: '/assets/layout-development-model.png', tag: 'Layout',
+  {name: 'Sustainable layout', img: '/assets/layout-development-model.webp', tag: 'Layout',
     points: ['Recharge wells along the storm drains', 'Tree-lined roads and green open spaces', 'Solar street lights and permeable walkways']},
-  {name: 'Efficient factory & warehouse', img: '/assets/industrial-model-v2.png', tag: 'Industrial', boxed: true,
+  {name: 'Efficient factory & warehouse', img: '/assets/industrial-model-v2.webp', tag: 'Industrial', boxed: true,
     points: ['Big roofs turned into solar plants', 'Skylights to cut daytime lighting', 'Roof water collected for process use']},
 ];
 
@@ -73,7 +73,7 @@ function Hero({setRoute}){
       </div>
     </div>
     <figure className="gr-hero-art">
-      <img src="/assets/mrs-sustainable-diorama-3d.png" alt="3D model of a green home with rooftop solar, rainwater tank, terraced native garden and a small pond"/>
+      <img src="/assets/mrs-sustainable-diorama-3d.webp" alt="3D model of a green home with rooftop solar, rainwater tank, terraced native garden and a small pond"/>
       {SPOTS.map((sp, k) => <button key={sp.title} className={`gr-hot ${k === i ? 'is-on' : ''}`} style={{left: `${sp.x}%`, top: `${sp.y}%`}} onClick={() => pick(k)} aria-label={sp.title}><sp.Icon size={15}/></button>)}
     </figure>
   </section>;
