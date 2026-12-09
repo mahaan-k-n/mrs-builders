@@ -42,7 +42,7 @@ const PROJECTS = [
     points: ['Daylit floors with shaded glass', 'Rooftop or car-park solar', 'Designed with a green rating in mind, if you want one']},
   {name: 'Sustainable layout', img: '/assets/layout-development-model.webp', tag: 'Layout',
     points: ['Recharge wells along the storm drains', 'Tree-lined roads and green open spaces', 'Solar street lights and permeable walkways']},
-  {name: 'Efficient factory & warehouse', img: '/assets/industrial-model-v2.webp', tag: 'Industrial', boxed: true,
+  {name: 'Efficient factory & warehouse', img: '/assets/industrial-model-3d.webp', tag: 'Industrial',
     points: ['Big roofs turned into solar plants', 'Skylights to cut daytime lighting', 'Roof water collected for process use']},
 ];
 

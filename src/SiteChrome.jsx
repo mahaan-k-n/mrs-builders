@@ -4,6 +4,11 @@ import {CONTACT, whatsappGeneral} from './contactInfo.js';
 import {href} from './router.js';
 import './site-chrome.css';
 
+/* MRS 3D mark with the full company name beside it, used in the header, menu and footer. */
+export function BrandMark(){
+  return <><img src="/assets/mrs-logo-mark.webp" alt="" width="517" height="234"/><span className="brand-words"><b>Builders &amp;</b><b>Developers</b></span></>;
+}
+
 /* Brand marks for social links (lucide no longer ships brand icons). */
 export function InstagramIcon({size = 18}){return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>;}
 export function FacebookIcon({size = 18}){return <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.1H7.7v3h2.6V21h3.2z"/></svg>;}
@@ -36,7 +41,7 @@ export function ContactFooter({route, setRoute}){
       </ul>
     </section>}
     <div className="cf-base">
-      <a href={href('/')} className="cf-brand" aria-label="MRS Builders home" onClick={e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); setRoute('/'); }}><img src="/assets/mrs-builders-3d-logo.webp" alt="MRS Builders"/></a>
+      <a href={href('/')} className="cf-brand brand-lockup" aria-label="MRS Builders and Developers, home" onClick={e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); setRoute('/'); }}><BrandMark/></a>
       <nav aria-label="Footer">
         {[['What We Build', '/build'], ['Home Automation', '/automation'], ['Green Building', '/green'], ['Gallery', '/gallery'], ['Contact', '/contact']].map(([n, p]) =>
           <a key={p} href={href(p)} onClick={e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); setRoute(p); }}>{n}</a>)}

@@ -5,7 +5,7 @@
 .gr :focus-visible{outline:3px solid var(--gr-gold-2);outline-offset:3px;border-radius:8px}
 .gr h1,.gr h2,.gr h3{color:var(--gr-text);font-family:var(--sans)}
 .gr em{font-style:normal;color:var(--gr-leaf)}
-.gr-eyebrow{margin:0 0 14px;color:var(--gr-gold-2);font:500 12px 'DM Mono',monospace;letter-spacing:.1em}
+.gr-eyebrow{margin:0 0 14px;color:var(--gr-gold-2);font:700 12px var(--label);letter-spacing:.1em}
 .gr-btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.07);
   color:var(--gr-text);font:700 14.5px var(--sans);cursor:pointer;transition:background-color .2s,transform .2s}
 .gr-btn:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
@@ -49,13 +49,13 @@
 .gr-filters{display:flex;flex-wrap:wrap;gap:8px}
 .gr-filters button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:none;color:var(--gr-text);
   font:600 14px var(--sans);cursor:pointer;transition:all .2s}
-.gr-filters button small{color:var(--gr-muted);font:500 11px 'DM Mono',monospace}
+.gr-filters button small{color:var(--gr-muted);font:700 11px var(--label)}
 .gr-filters button.is-on{background:var(--gr-text);border-color:var(--gr-text);color:var(--gr-ink)}
 .gr-filters button.is-on small{color:var(--gr-ink)}
 .gr-idea-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
 .gr-idea{display:flex;flex-direction:column;gap:4px;padding:clamp(12px,2vh,18px);border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--gr-line);border-top:3px solid var(--c,var(--gr-leaf));
   animation:gr-in .4s var(--gr-ease)}
-.gr-idea small{color:var(--c,var(--gr-leaf));font:500 10.5px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+.gr-idea small{color:var(--c,var(--gr-leaf));font:700 10.5px var(--label);letter-spacing:.08em;text-transform:uppercase}
 .gr-idea b{font-size:15.5px;letter-spacing:-.01em}
 .gr-idea span{color:var(--gr-muted);font-size:13.5px;line-height:1.45}
 .gr-idea.is-energy{--c:#FFC233}.gr-idea.is-water{--c:#6FD3FF}.gr-idea.is-comfort{--c:#FF8A3D}.gr-idea.is-materials{--c:#C9B38A}.gr-idea.is-landscape{--c:#5BE3A6}
@@ -70,7 +70,7 @@
 .gr-proj.is-on img{transform:translate(-50%,-56%) scale(1);opacity:1}
 .gr-proj.is-boxed img{mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(ellipse 60% 60% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 60% 60% at 50% 50%,#000 60%,transparent 100%)}
 .gr-proj-hit{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:6px;padding:18px;border:0;background:none;color:var(--gr-text);font:inherit;text-align:left;cursor:pointer}
-.gr-proj-tag{padding:4px 10px;border-radius:999px;background:rgba(91,227,166,.16);color:var(--gr-leaf);font:500 11px 'DM Mono',monospace;letter-spacing:.06em}
+.gr-proj-tag{padding:4px 10px;border-radius:999px;background:rgba(91,227,166,.16);color:var(--gr-leaf);font:700 11px var(--label);letter-spacing:.06em}
 .gr-proj-hit b{font-size:clamp(16px,1.5vw,22px);letter-spacing:-.02em;line-height:1.15}
 .gr-proj-body{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(180deg,rgba(4,33,31,0),rgba(4,33,31,.92) 35%);
   opacity:0;transform:translateY(12px);transition:opacity .4s,transform .5s var(--gr-ease);pointer-events:none}
@@ -95,7 +95,7 @@
 .gr-out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 0}
 .gr-out div{padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.05)}
 .gr-out div.is-big{grid-column:1/-1;background:rgba(91,227,166,.1);border:1px solid rgba(91,227,166,.3)}
-.gr-out dt{color:var(--gr-muted);font:500 11px 'DM Mono',monospace;letter-spacing:.04em}
+.gr-out dt{color:var(--gr-muted);font:700 11px var(--label);letter-spacing:.04em}
 .gr-out dd{margin:2px 0 0;font:600 18px var(--sans);font-variant-numeric:tabular-nums}
 .gr-out .is-big dd{font-size:clamp(22px,min(2vw,3.6vh),30px);color:var(--gr-leaf)}
 .gr-out dd small{margin-left:4px;color:var(--gr-muted);font-size:13px;font-weight:500}

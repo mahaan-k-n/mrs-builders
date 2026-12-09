@@ -8,7 +8,7 @@ export const SITE_URL = 'https://mrsbuildersanddevelopers.in';
 export const PAGES = {
   '/': {
     title: 'MRS Builders and Developers | Construction Company in Mysuru',
-    description: 'MRS Builders and Developers, Mysuru: homes, villas, commercial buildings, pre-fab, industrial facilities, layouts and farmhouses, with home automation and green building. Call +91 63636 11259.',
+    description: 'MRS Builders and Developers, Mysuru: homes, villas, apartments, commercial buildings, industrial facilities, layouts and farmhouses, with home automation and green building. Call +91 63636 11259.',
   },
   '/about': {
     title: 'About Us | MRS Builders and Developers, Mysuru',
@@ -19,8 +19,8 @@ export const PAGES = {
     description: 'Meet the people behind MRS Builders and Developers: leadership, design and engineering, and technology and business.',
   },
   '/build': {
-    title: 'What We Build | Homes, Commercial, Pre-fab, Industrial | MRS Builders Mysuru',
-    description: 'Independent homes and villas, commercial buildings, pre-fab and modular builds, industrial facilities, plotted layouts and farmhouses in and around Mysuru.',
+    title: 'What We Build | Homes, Apartments, Commercial, Industrial | MRS Builders Mysuru',
+    description: 'Independent homes and villas, apartment buildings, commercial buildings, industrial facilities, plotted layouts and farmhouses in and around Mysuru.',
   },
   '/automation': {
     title: 'Home Automation | Smart Homes in Mysuru | MRS Builders',
@@ -32,7 +32,7 @@ export const PAGES = {
   },
   '/gallery': {
     title: 'Projects Gallery | MRS Builders and Developers',
-    description: 'Selected residential, commercial, pre-fabricated and industrial projects by MRS Builders and Developers, Mysuru.',
+    description: 'Selected residential, commercial and industrial projects by MRS Builders and Developers, Mysuru.',
   },
   '/contact': {
     title: 'Contact Us | MRS Builders and Developers, Mysuru',

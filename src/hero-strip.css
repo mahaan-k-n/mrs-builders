@@ -27,19 +27,12 @@
   width:min(47vw,700px);margin:0;pointer-events:none;
 }
 .has-site-strip .hero-house[data-kind="Commercial"]{--drop:9.1%}
-.has-site-strip .hero-house[data-kind="Pre-Fabricated"]{--drop:7.6%}
-.has-site-strip .hero-house[data-kind="Industrial"]{--drop:18%}
+.has-site-strip .hero-house[data-kind="Apartments"]{--drop:9%}
+.has-site-strip .hero-house[data-kind="Industrial"]{--drop:18.4%}
 .has-site-strip .hero-house-img{
   display:block;width:100%;height:auto;transform:translateY(var(--drop));
   filter:drop-shadow(0 22px 22px rgba(2,13,33,.42));
   animation:hero-house-in .8s cubic-bezier(.2,.8,.2,1) both;
-}
-/* Pre-fab and industrial renders have a dark studio backdrop instead of transparency */
-.has-site-strip .hero-house[data-kind="Pre-Fabricated"] .hero-house-img,
-.has-site-strip .hero-house[data-kind="Industrial"] .hero-house-img{
-  mix-blend-mode:lighten;filter:none;
-  -webkit-mask-image:radial-gradient(ellipse 64% 62% at 50% 50%,#000 62%,transparent 100%);
-          mask-image:radial-gradient(ellipse 64% 62% at 50% 50%,#000 62%,transparent 100%);
 }
 @keyframes hero-house-in{from{opacity:0;transform:translateY(calc(var(--drop) + 18px))}to{opacity:1;transform:translateY(var(--drop))}}
 .has-site-strip .hero-model-label{position:absolute;z-index:3;right:0;top:-6px;bottom:auto}

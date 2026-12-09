@@ -1,0 +1,119 @@
+/* Dec 2026 fixes from client review: typography, brand lockup, mobile menu, about stats, packages, team prefixes.
+   Loaded last so it settles the older layered stylesheets. */
+
+:root{
+  --display:'Sora Variable',Sora,'Manrope Variable',system-ui,sans-serif;
+  --label:'Manrope Variable',Manrope,system-ui,sans-serif;
+  --serif:var(--display);
+}
+
+/* ---------- Typography ---------- */
+/* One display face for every heading; the :not(#_) lifts specificity above the older per-section rules. */
+:is(h1,h2,h3,h4):not(#_){font-family:var(--display)!important}
+:is(h1,h2):not(#_){font-weight:600!important;letter-spacing:-.03em!important;line-height:1.06!important}
+:is(h1,h2):not(#_) em{font-style:normal}
+h3:not(#_),h4:not(#_){font-weight:600!important}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+/* Headline sizes that read well on a phone without crowding */
+@media(max-width:760px){
+  h1:not(#_){font-size:clamp(34px,9.6vw,44px)!important}
+  h2:not(#_){font-size:clamp(28px,8vw,38px)!important}
+}
+
+/* ---------- Brand lockup: 3D mark + "Builders & Developers" ---------- */
+.brand.brand-lockup,.cf-brand.brand-lockup{display:flex!important;align-items:center;gap:10px;line-height:1;text-decoration:none}
+.brand-lockup img{display:block;height:44px!important;width:auto!important;max-width:none!important;object-fit:contain}
+.brand-lockup .brand-words:not(#_){display:flex;flex-direction:column;gap:4px;padding:2px 0 2px 10px;border-left:1px solid rgba(216,179,107,.5);
+  font:800 10px/1.05 var(--label);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;
+  color:#e2bf78;background:linear-gradient(180deg,#f8e6bb 0%,#d9ad5c 55%,#b88536 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.brand-words b{font-weight:inherit}
+@media(max-width:760px){
+  .brand-lockup img{height:34px!important}
+  .brand-lockup .brand-words:not(#_){font-size:8.5px;gap:3px;padding-left:8px;letter-spacing:.18em}
+  .brand.brand-lockup{gap:8px}
+}
+.cf-brand.brand-lockup img{height:46px!important}
+
+/* ---------- Mobile / tablet menu ---------- */
+.drawer{display:none}
+@media(max-width:1180px){
+  header{z-index:40!important}
+  header .enquire{display:none!important}
+  body.menu-open header,body.menu-open.scrolled header{background:#061a3a!important;color:#fff!important;border-bottom:1px solid #ffffff1a!important;backdrop-filter:none}
+  .drawer{display:flex!important;flex-direction:column;position:fixed;z-index:35;inset:var(--hdr) 0 0 0;margin:0;
+    padding:8px 22px calc(26px + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg,#061a3a 0%,#0a2a5e 100%);color:#fff;
+    overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+    animation:drawer-in .28s cubic-bezier(.2,.8,.2,1) both}
+  .drawer .drawer-links{display:flex!important;flex-direction:column;gap:0;font-size:inherit;margin:0}
+  .drawer .drawer-links a{display:flex;align-items:center;gap:14px;min-height:56px;padding:12px 2px;border-bottom:1px solid #ffffff1c;
+    font:600 20px/1.2 var(--display);letter-spacing:-.01em;color:#fff;opacity:1;text-decoration:none;
+    opacity:0;animation:drawer-link-in .35s ease forwards}
+  .drawer .drawer-links a:nth-child(1){animation-delay:.03s}.drawer .drawer-links a:nth-child(2){animation-delay:.06s}
+  .drawer .drawer-links a:nth-child(3){animation-delay:.09s}.drawer .drawer-links a:nth-child(4){animation-delay:.12s}
+  .drawer .drawer-links a:nth-child(5){animation-delay:.15s}.drawer .drawer-links a:nth-child(6){animation-delay:.18s}
+  .drawer .drawer-links a:nth-child(7){animation-delay:.21s}.drawer .drawer-links a:nth-child(8){animation-delay:.24s}
+  .drawer .drawer-links a:after,.drawer .drawer-links a:before{display:none!important}
+  .drawer .drawer-links a b{min-width:22px;font:700 11px var(--label);letter-spacing:.1em;color:#d8b36b}
+  .drawer .drawer-links a svg{margin-left:auto;flex:none;opacity:.4;transition:transform .2s,opacity .2s}
+  .drawer .drawer-links a:active svg,.drawer .drawer-links a:hover svg{opacity:1;transform:translate(2px,-2px)}
+  .drawer .drawer-links a.active{color:#e7c27c}
+  .drawer .drawer-links a.active svg{opacity:1;color:#e7c27c}
+  .drawer-foot{margin-top:auto;padding-top:28px;display:grid;gap:14px;justify-items:start}
+  .drawer-cta{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:14px 22px;background:#d9a84e;color:#071027;font:700 15px var(--label);cursor:pointer}
+  .drawer-foot p{margin:0;font:500 13px/1.5 var(--label);color:#ffffff99}
+  body.menu-open .dock{display:none!important}
+}
+@media(max-width:1180px) and (min-width:761px){
+  .drawer{padding-inline:max(40px,8vw)}
+  .drawer .drawer-links a{font-size:26px;min-height:68px}
+}
+@keyframes drawer-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes drawer-link-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.drawer,.drawer .drawer-links a{animation:none!important;opacity:1!important}}
+
+/* ---------- About: stats strip, evenly spread and centred ---------- */
+.about-proof:not(#_){grid-template-columns:repeat(3,1fr);gap:0}
+.about-proof>div{align-items:center;text-align:center;justify-content:center;padding:4px 18px}
+.about-proof>div+div{border-left:1px solid rgba(16,40,76,.2)}
+.about-proof strong{letter-spacing:-.04em!important;font-family:var(--display)!important;font-weight:600!important}
+@media(max-width:760px){
+  .about-proof:not(#_){grid-template-columns:repeat(3,1fr);padding:34px 10px;gap:0}
+  .about-proof>div{padding:2px 8px;gap:8px}
+  .about-proof:not(#_) strong{font-size:clamp(30px,9vw,40px)}
+  .about-proof span{font-size:12px!important;line-height:1.35}
+}
+
+/* ---------- Build packages ---------- */
+.packages-note{display:block;margin-top:14px;color:#66758d;font-size:15px}
+.pkg-level{display:block;margin:0 0 14px;color:#c99a4a;font-size:11px;letter-spacing:.28em}
+.pkg-level i{font-style:normal;color:#dce4ef}
+.packages-grid:not(#_) h3{margin-bottom:6px;font-size:28px;letter-spacing:-.02em}
+.packages-grid:not(#_)>article>p.pkg-tag{min-height:0;margin:0 0 12px;color:#0c3f88;font-weight:700;font-size:14px;line-height:1.4}
+.packages-grid:not(#_)>article>p.pkg-base{min-height:0;margin:6px 0 4px;color:#a97535;font:800 11px var(--label);letter-spacing:.12em;text-transform:uppercase}
+.packages-grid:not(#_)>article>p:not(.pkg-tag):not(.pkg-base){min-height:0;margin-bottom:14px}
+.packages-grid li{font-size:13.5px}
+.packages-grid button{border-radius:2px}
+
+/* ---------- Team: professional prefixes ---------- */
+.team-prefix{font-weight:500;opacity:.7}
+
+/* ---------- Home hero on phones ---------- */
+@media(max-width:760px){
+  .reference-intro.has-site-strip .reference-copy:not(#_){align-self:stretch;width:auto}
+  .refreshed-hero .reference-copy h1:not(#_){font-size:clamp(31px,8.8vw,38px)!important}
+}
+
+/* ---------- "Designed for different demands": the apartment tower is tall and slim, so give it more room ---------- */
+.layered-scale article:nth-child(2) img:not(#_){transform:scale(1.75)!important;transform-origin:50% 62%}
+.layered-scale article:nth-child(2).is-active img:not(#_){transform:scale(1.65)!important}
+
+/* Hero headline: Sora runs wider than Manrope, so keep it to two lines on laptops */
+@media(min-width:761px){.refreshed-hero .reference-copy h1:not(#_){font-size:clamp(40px,3.7vw,62px)!important}}
+
+/* Standards: the landscape diorama replaces the tall tower (now the Apartments model); let it float, centred */
+.standards-photo:not(#_){background:transparent;display:flex;align-items:center;justify-content:center}
+.standards-photo:not(#_) img{height:auto;max-height:100%;transform:none;mix-blend-mode:normal;filter:drop-shadow(0 24px 30px rgba(0,8,24,.45))}
+
+/* On the light scrolled header the gold words need more depth to stay readable */
+body.scrolled:not(.menu-open) header .brand-lockup .brand-words:not(#_){background:linear-gradient(180deg,#b9853a 0%,#8a5f1f 100%);-webkit-background-clip:text;background-clip:text;border-left-color:rgba(138,95,31,.35)}

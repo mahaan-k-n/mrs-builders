@@ -5,8 +5,8 @@ import {SocialLinks, Email} from './SiteChrome.jsx';
 import {plannerBrief} from './WhatWeBuild.jsx';
 import './contact-page.css';
 
-const TYPES = ['Home', 'Commercial', 'Pre-fab', 'Industrial', 'Layout', 'Farmhouse', 'Green build', 'Not sure yet'];
-const FROM_PLANNER = {Residential: 'Home', Commercial: 'Commercial', 'Pre-fab': 'Pre-fab', Industrial: 'Industrial', Layout: 'Layout', Farmhouse: 'Farmhouse'};
+const TYPES = ['Home', 'Apartments', 'Commercial', 'Industrial', 'Layout', 'Farmhouse', 'Green build', 'Not sure yet'];
+const FROM_PLANNER = {Residential: 'Home', Commercial: 'Commercial', Apartments: 'Apartments', Industrial: 'Industrial', Layout: 'Layout', Farmhouse: 'Farmhouse'};
 const WHEN = ['Within 3 months', 'In 3–12 months', 'Just exploring'];
 const PLANNER_WHEN = {soon: WHEN[0], later: WHEN[1], exploring: WHEN[2]};
 

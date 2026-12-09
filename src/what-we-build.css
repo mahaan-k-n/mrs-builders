@@ -3,7 +3,7 @@
 .wwb{
   --w-ink:#071027;--w-navy:#061a3a;--w-navy-2:#0b2453;--w-card:#224588;
   --w-gold:#D9A84E;--w-gold-2:#F2C56B;--w-text:#F3F6FF;--w-muted:#A9B8DA;--w-line:rgba(255,255,255,.1);--w-mint:#2EE6C5;
-  --w-mono:'DM Mono',ui-monospace,Menlo,monospace;
+  --w-mono:var(--label);
   --w-ease:cubic-bezier(.7,0,.2,1);--w-ease-out:cubic-bezier(.2,.8,.2,1);
   --w-pad:max(20px,7.5%);
   background:var(--w-navy);color:var(--w-text);font-family:var(--sans,Manrope,system-ui,sans-serif);-webkit-font-smoothing:antialiased;

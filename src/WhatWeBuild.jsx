@@ -12,17 +12,17 @@ const CATEGORIES = [
     title: 'Homes, shaped around how you live.', tag: 'Independent houses and villas on your plot, designed with you room by room.',
     facts: [['Best for', 'Independent homes, villas'], ['Typical timeline*', '10–14 months'], ['Includes', 'Design to handover']],
     plan: 'Residential', cta: 'Plan my home'},
+  {key: 'apartments', name: 'Apartments', bg: '#224588', img: '/assets/apartments-model.webp', alt: 'Multi-storey apartment tower with balconies and planted terraces',
+    loop: 'about-timelapse', loopAlt: 'A building frame, floors and glass going up storey by storey',
+    title: 'Apartments built for shared living.', tag: 'Well-planned homes with parking and shared amenities, from approvals to handover.',
+    facts: [['Best for', 'Landowners, developers'], ['Typical timeline*', '18–30 months'], ['Includes', 'Approvals to handover']],
+    plan: 'Apartments', cta: 'Plan apartments'},
   {key: 'commercial', name: 'Commercial', bg: '#224588', img: '/assets/commercial-model.webp', alt: 'Three-storey commercial building with glass and timber fins',
     loop: 'build-commercial-facade', loopAlt: 'Glass facade panels being fitted to a tower',
     title: 'Workplaces that work as hard as you do.', tag: 'Offices, showrooms and mixed-use buildings planned around footfall, light and daily operations.',
     facts: [['Best for', 'Offices, retail, mixed-use'], ['Typical timeline*', '12–18 months'], ['Includes', 'Approvals to fit-out']],
     plan: 'Commercial', cta: 'Plan my building'},
-  {key: 'prefab', name: 'Pre-fab & Modular', bg: '#1b2625', boxed: true, img: '/assets/prefab-model-v2.webp', alt: 'Modular prefabricated building with steel frame and timber panels',
-    loop: 'build-prefab-install', loopAlt: 'A crane lowering a factory-made module into place',
-    title: 'Built off-site. Ready sooner.', tag: 'Factory-made modules installed on your site with less disruption and a shorter build.',
-    facts: [['Best for', 'Studios, site offices, retreats'], ['Typical timeline*', '3–5 months'], ['Includes', 'Foundation to install']],
-    plan: 'Pre-fab', cta: 'Plan a modular build'},
-  {key: 'industrial', name: 'Industrial', bg: '#0b0c0f', boxed: true, img: '/assets/industrial-model-v2.webp', alt: 'Industrial warehouse with solar roof and loading bays',
+  {key: 'industrial', name: 'Industrial', bg: '#224588', img: '/assets/industrial-model-3d.webp', alt: 'Industrial warehouse with solar roof and loading bays',
     loop: 'build-industrial-site', loopAlt: 'Gantry crane, conveyor and forklift at work in a facility',
     title: 'Facilities built to your process.', tag: 'Warehouses, workshops and plants with the spans, loading and services your operation needs.',
     facts: [['Best for', 'Warehouses, workshops'], ['Typical timeline*', '8–12 months'], ['Includes', 'Steel, MEP, yard works']],
@@ -49,16 +49,16 @@ const STEPS = [
 const FEED = [
   ['/assets/residential-photo.webp', 'Ground-floor slab cast', 'MON · 6:40 PM'],
   ['/assets/commercial-photo.webp', 'First-floor columns up, checked', 'THU · 5:15 PM'],
-  ['/assets/prefab-photo.webp', 'Windows on site for fitting', 'SAT · 11:02 AM'],
+  ['/assets/industrial-photo.webp', 'Roof sheets fixed on the warehouse', 'SAT · 11:02 AM'],
 ];
 
 const WORDS = {
-  type: {Residential: 'home', Commercial: 'commercial building', 'Pre-fab': 'pre-fab build', Industrial: 'industrial facility', Layout: 'layout development', Farmhouse: 'farmhouse'},
+  type: {Residential: 'home', Commercial: 'commercial building', Apartments: 'apartment building', Industrial: 'industrial facility', Layout: 'layout development', Farmhouse: 'farmhouse'},
   land: {own: ['on ', 'your own plot', ''], looking: ["while you're ", 'still finding land', '']},
   when: {soon: ['starting ', 'within 3 months', ''], later: ['starting ', 'in 3–12 months', ''], exploring: ['', 'just exploring', ' for now']},
 };
 const CHIPS = {
-  type: [['Residential', 'Home'], ['Commercial', 'Commercial'], ['Pre-fab', 'Pre-fab'], ['Industrial', 'Industrial'], ['Layout', 'Layout'], ['Farmhouse', 'Farmhouse']],
+  type: [['Residential', 'Home'], ['Apartments', 'Apartments'], ['Commercial', 'Commercial'], ['Industrial', 'Industrial'], ['Layout', 'Layout'], ['Farmhouse', 'Farmhouse']],
   land: [['own', 'I have a plot'], ['looking', 'Still looking']],
   when: [['soon', 'Within 3 months'], ['later', '3–12 months'], ['exploring', 'Just exploring']],
 };

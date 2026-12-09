@@ -14,6 +14,10 @@ const GROUPS = [
     ['MK', 'Mahaan K N', 'Technology & Digital Innovation Consultant', '/assets/mahaan-kn-2026.webp'],
     ['VM', 'Vivek M', 'Marketing & Business Development Consultant']]],
 ];
+/* Professional prefix shown before a name: 'Er.' for engineers, 'Ar.' for registered architects.
+   Ar. is a protected title in India (Council of Architecture), so add it only for registered architects. */
+const PREFIX = {
+};
 const PEOPLE = GROUPS.flatMap(([group, people]) => people.map(p => [group, ...p]));
 
 /* Team page: heading on the left, eight large portrait cards (4 × 2) on the right, all on one screen. */
@@ -28,11 +32,11 @@ export default function TeamPage(){
     <ul className="team-one-grid">
       {PEOPLE.map(([group, initials, name, role, photo]) => <li className="team-card" key={name}>
         <div className={`team-portrait ${photo ? 'has-photo' : ''}`}>
-          {photo ? <img src={photo} alt={`${name}, ${role}`}/> : <><span aria-hidden="true">{initials}</span><i aria-hidden="true"/></>}
+          {photo ? <img src={photo} alt={`${PREFIX[name] ? PREFIX[name] + ' ' : ''}${name}, ${role}`}/> : <><span aria-hidden="true">{initials}</span><i aria-hidden="true"/></>}
         </div>
         <div className="team-card-copy">
           <small>{group}</small>
-          <h2>{name}</h2>
+          <h2>{PREFIX[name] && <span className="team-prefix">{PREFIX[name]} </span>}{name}</h2>
           <p>{role}</p>
         </div>
       </li>)}
